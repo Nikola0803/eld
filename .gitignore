@@ -1,0 +1,13 @@
+# Dependencies and generated files
+node_modules/
+out/
+
+# Local archives and logs
+*.zip
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+*.local
