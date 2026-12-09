@@ -130,12 +130,12 @@ export default function PricingPage() {
       <section className="bg-[#0F172A] pt-32 pb-20 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Transparent Pricing</span>
+            <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">ELD Sentry Pricing</span>
             <h1 className="text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
-              Per-Truck. No Surprises.
+              Compliance Coverage That Scales With Your Fleet.
             </h1>
             <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-              The more trucks you run, the less you pay per truck. No hidden fees, no contracts, no overage charges.
+              ELD Sentry gives every truck proactive HOS monitoring and audit-ready support. The more trucks you run, the less you pay per truck—no hidden fees or long-term contracts.
             </p>
           </div>
 

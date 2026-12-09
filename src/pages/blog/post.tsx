@@ -45,15 +45,15 @@ export default function BlogPostPage() {
       },
       publisher: {
         '@type': 'Organization',
-        name: 'FleetGuard',
+        name: 'ELD Sentry Logistics',
         logo: {
           '@type': 'ImageObject',
-          url: 'https://fleetguard.com/logo.png',
+          url: 'https://eldsentry.com/favicon.svg',
         },
       },
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': `https://fleetguard.com/blog/${post.slug}`,
+        '@id': `https://eldsentry.com/blog/${post.slug}`,
       },
       keywords: post.tags.join(', '),
       articleSection: post.category,
@@ -71,7 +71,7 @@ export default function BlogPostPage() {
     document.head.appendChild(script);
 
     // Also update page title and meta description
-    document.title = `${post.title} | FleetGuard`;
+    document.title = `${post.title} | ELD Sentry`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', post.metaDescription);
 
@@ -206,7 +206,7 @@ export default function BlogPostPage() {
             <p className="text-slate-500 text-xs font-semibold uppercase tracking-wider mb-3">Share this article</p>
             <div className="flex gap-2">
               <a
-                href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`https://fleetguard.com/blog/${post.slug}`)}`}
+                href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`https://eldsentry.com/blog/${post.slug}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 flex items-center justify-center bg-slate-100 hover:bg-slate-200 rounded-full transition-colors cursor-pointer"
@@ -214,7 +214,7 @@ export default function BlogPostPage() {
                 <i className="ri-twitter-x-line text-slate-600 text-sm" />
               </a>
               <a
-                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`https://fleetguard.com/blog/${post.slug}`)}`}
+                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`https://eldsentry.com/blog/${post.slug}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 flex items-center justify-center bg-slate-100 hover:bg-slate-200 rounded-full transition-colors cursor-pointer"
@@ -222,7 +222,7 @@ export default function BlogPostPage() {
                 <i className="ri-linkedin-line text-slate-600 text-sm" />
               </a>
               <a
-                href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(`I thought you would find this useful: https://fleetguard.com/blog/${post.slug}`)}`}
+                href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(`I thought you would find this useful: https://eldsentry.com/blog/${post.slug}`)}`}
                 className="w-9 h-9 flex items-center justify-center bg-slate-100 hover:bg-slate-200 rounded-full transition-colors cursor-pointer"
               >
                 <i className="ri-mail-line text-slate-600 text-sm" />

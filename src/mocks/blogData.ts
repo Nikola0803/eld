@@ -62,7 +62,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>FMCSA has indicated that speed limiter violations will be treated as vehicle maintenance violations under the SMS system, adding points to your Vehicle Maintenance BASIC. Carriers found to have tampered with speed limiters face civil penalties of up to $16,000 per violation.</p>
 <h2>Industry Reaction</h2>
 <p>The American Trucking Associations called the rule "a significant step forward for highway safety." The Owner-Operator Independent Drivers Association expressed concerns about speed differential issues on multi-lane highways where passenger vehicles travel faster than 68 MPH.</p>
-<p>FleetGuard will be monitoring enforcement guidance as it develops. <a href="/contact">Contact us</a> if you need help auditing your fleet for speed limiter compliance.</p>
+<p>ELD Sentry will be monitoring enforcement guidance as it develops. <a href="/contact">Contact us</a> if you need help auditing your fleet for speed limiter compliance.</p>
     `,
   },
   {
@@ -97,7 +97,7 @@ export const industryNewsPosts: BlogPost[] = [
 <h2>Penalties for Non-Compliance</h2>
 <p>FMCSA treats Clearinghouse violations as driver qualification file violations. Penalties include civil penalties up to $16,000 per violation, CSA score points in the Driver Fitness BASIC, and potential conditional or unsatisfactory safety rating.</p>
 <h2>How to Update Your Compliance Program</h2>
-<p>Review your pre-employment and annual query procedures. Implement a process for obtaining electronic driver consent. Create a calendar system that tracks when each driver's annual query is due. FleetGuard monitors Clearinghouse compliance as part of our Fleet and Enterprise plans. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
+<p>Review your pre-employment and annual query procedures. Implement a process for obtaining electronic driver consent. Create a calendar system that tracks when each driver's annual query is due. ELD Sentry monitors Clearinghouse compliance as part of our Fleet and Enterprise plans. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
     `,
   },
   {
@@ -130,7 +130,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>Send a written request to the broker via email after the load is delivered. Include the load number, pickup and delivery dates, and a statement requesting the transaction record under 49 CFR Part 371. The broker has 48 hours to respond. If they do not, you can file a complaint with FMCSA through the National Consumer Complaint Database.</p>
 <h2>Broker Pushback: What to Expect</h2>
 <p>Some brokers are pushing back on the rule, claiming it violates their confidentiality agreements with shippers. FMCSA has been clear: the rule supersedes any confidentiality provisions in broker-shipper contracts. Carriers have a federal right to this information. If a broker tells you the information is confidential, cite 49 CFR Part 371 and file a complaint if they continue to refuse.</p>
-<p>FleetGuard helps carriers navigate regulatory changes like this one. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
+<p>ELD Sentry helps carriers navigate regulatory changes like this one. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
     `,
   },
   {
@@ -161,7 +161,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>Carriers remain responsible for ensuring ADS systems are properly maintained and functioning. ADS malfunction is not a defense against HOS violations if the carrier failed to maintain the system. Carriers must maintain ADS maintenance records as part of their vehicle maintenance files, and ADS-related crashes are still reportable under DOT accident reporting requirements.</p>
 <h2>What This Means for Your Fleet</h2>
 <p>If you currently operate ADS vehicles, review your HOS logging procedures against the new guidance and update driver training to cover the new inspection protocols. If you are considering ADS technology, verify FMCSA exemption approval status before purchasing. FMCSA is expected to issue formal rulemaking on ADS vehicles within the next 18-24 months.</p>
-<p>FleetGuard monitors all FMCSA regulatory developments and will update clients as new rules take effect. <a href="/contact">Contact us</a> to discuss how emerging regulations affect your fleet's compliance strategy.</p>
+<p>ELD Sentry monitors all FMCSA regulatory developments and will update clients as new rules take effect. <a href="/contact">Contact us</a> to discuss how emerging regulations affect your fleet's compliance strategy.</p>
     `,
   },
 ];
@@ -213,21 +213,21 @@ export const blogPosts: BlogPost[] = [
 <h2>How to Check Your CSA Score</h2>
 <p>You can view your CSA score through the FMCSA SMS portal, but the interface is notoriously difficult to navigate. Many fleet owners do not realize their score has crossed the alert threshold until they are already being targeted by DOT.</p>
 
-<p>FleetGuard offers a free <a href="/safety-check">Safety Score Checker</a> that pulls your public FMCSA data and presents it in a clear, actionable format — including your estimated audit cost exposure.</p>
+<p>ELD Sentry offers a free <a href="/safety-check">Safety Score Checker</a> that pulls your public FMCSA data and presents it in a clear, actionable format — including your estimated audit cost exposure.</p>
 
 <h2>How to Improve Your CSA Score</h2>
 
 <h3>1. Dispute Incorrect Violations Through DataQ</h3>
-<p>Not every violation on your record is accurate. FMCSA allows carriers to challenge incorrect violations through the DataQ system. FleetGuard handles DataQ disputes as part of our standard service — we have a 78% success rate on getting erroneous violations removed.</p>
+<p>Not every violation on your record is accurate. FMCSA allows carriers to challenge incorrect violations through the DataQ system. ELD Sentry handles DataQ disputes as part of our standard service — we have a 78% success rate on getting erroneous violations removed.</p>
 
 <h3>2. Fix Root Causes, Not Just Symptoms</h3>
-<p>If your drivers are getting HOS violations, the problem is usually not the drivers — it is your ELD setup, dispatch scheduling, or lack of real-time monitoring. FleetGuard identifies the root cause and fixes it at the system level.</p>
+<p>If your drivers are getting HOS violations, the problem is usually not the drivers — it is your ELD setup, dispatch scheduling, or lack of real-time monitoring. ELD Sentry identifies the root cause and fixes it at the system level.</p>
 
 <h3>3. Monitor in Real Time</h3>
 <p>Waiting for your next inspection to find out you have a problem is too late. Real-time HOS monitoring catches violations before they happen. Our Fleet and Enterprise clients get a live compliance dashboard that shows exactly what is happening across every truck and driver.</p>
 
 <h2>The Bottom Line</h2>
-<p>Your CSA score is the single most important number in your compliance life. A high score means more inspections, higher insurance premiums, lost contracts, and eventually a compliance audit that can cost $14,000 or more in fines. The good news: CSA scores are fixable. Most of our clients see measurable improvement within 90 days of starting with FleetGuard.</p>
+<p>Your CSA score is the single most important number in your compliance life. A high score means more inspections, higher insurance premiums, lost contracts, and eventually a compliance audit that can cost $14,000 or more in fines. The good news: CSA scores are fixable. Most of our clients see measurable improvement within 90 days of starting with ELD Sentry.</p>
 
 <p><a href="/contact">Talk to a compliance specialist</a> about your current CSA score and what it would take to get it under control.</p>
     `,
@@ -312,7 +312,7 @@ export const blogPosts: BlogPost[] = [
 <p>This is the #1 failure category. Ensure every driver has a complete, up-to-date file. Missing medical certificates and expired MVRs are the most common violations.</p>
 
 <h3>Step 3: Scrub Your HOS Records</h3>
-<p>Review the last 6 months of ELD data for violations. Address unassigned driving time, which is a red flag for investigators. FleetGuard's daily logbook scrubbing catches these issues before they become audit problems.</p>
+<p>Review the last 6 months of ELD data for violations. Address unassigned driving time, which is a red flag for investigators. ELD Sentry's daily logbook scrubbing catches these issues before they become audit problems.</p>
 
 <h3>Step 4: Organize Maintenance Records</h3>
 <p>Ensure every vehicle has current inspection documentation and that all DVIRs are complete and signed.</p>
@@ -331,8 +331,8 @@ export const blogPosts: BlogPost[] = [
 
 <p>The average cost of a failed audit — including fines, legal fees, and operational disruption — is $14,200 for a small fleet and can exceed $50,000 for larger operations.</p>
 
-<h2>How FleetGuard Helps</h2>
-<p>FleetGuard's audit preparation service includes a full pre-audit review of your files, a gap analysis, and a remediation plan. We have helped over 200 carriers pass their DOT audits with Satisfactory ratings. <a href="/contact">Contact us</a> to schedule your pre-audit review.</p>
+<h2>How ELD Sentry Helps</h2>
+<p>ELD Sentry's audit preparation service includes a full pre-audit review of your files, a gap analysis, and a remediation plan. We have helped over 200 carriers pass their DOT audits with Satisfactory ratings. <a href="/contact">Contact us</a> to schedule your pre-audit review.</p>
     `,
   },
   {
@@ -396,7 +396,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Total cost: $34,276</strong></li>
 </ul>
 
-<h3>Scenario B: FleetGuard Compliance Monitoring</h3>
+<h3>Scenario B: ELD Sentry Compliance Monitoring</h3>
 <ul>
 <li>10 trucks at $80/truck/month = $9,600/year</li>
 <li>Daily logbook scrubbing catches violations before they happen</li>
@@ -408,7 +408,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Net savings: $24,676 per year.</strong> And that does not include the value of avoiding a DOT audit, maintaining shipper relationships, and sleeping better at night.</p>
 
 <h2>Why Real-Time Monitoring Works</h2>
-<p>The key to preventing HOS violations is catching them before they happen — not after the inspection. FleetGuard's real-time monitoring system:</p>
+<p>The key to preventing HOS violations is catching them before they happen — not after the inspection. ELD Sentry's real-time monitoring system:</p>
 
 <ul>
 <li>Alerts dispatch when a driver is approaching their 11-hour driving limit</li>
@@ -420,13 +420,13 @@ export const blogPosts: BlogPost[] = [
 <p>Our clients see an average 73% reduction in HOS violations within the first 90 days.</p>
 
 <h2>Get Your Numbers</h2>
-<p>Want to know exactly what HOS violations are costing your fleet? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact FleetGuard</a> for a custom analysis of your potential savings.</p>
+<p>Want to know exactly what HOS violations are costing your fleet? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact ELD Sentry</a> for a custom analysis of your potential savings.</p>
     `,
   },
   {
     slug: 'dataq-dispute-process',
     title: 'How to Win a DataQ Dispute: The Step-by-Step Process for Carriers',
-    excerpt: '78% of DataQ disputes handled by FleetGuard result in violation removal. Here is the exact process we use to challenge incorrect FMCSA violations.',
+    excerpt: '78% of DataQ disputes handled by ELD Sentry result in violation removal. Here is the exact process we use to challenge incorrect FMCSA violations.',
     category: 'DataQ',
     readTime: '7 min read',
     publishedAt: '2026-03-28',
@@ -434,12 +434,12 @@ export const blogPosts: BlogPost[] = [
     authorRole: 'Former DOT Investigator',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20professional%20office%20desk%20with%20legal%20documents%2C%20a%20laptop%20showing%20a%20government%20website%2C%20and%20a%20coffee%20cup%2C%20clean%20modern%20workspace%2C%20warm%20lighting%2C%20editorial%20photography%20style&width=800&height=450&seq=blog4&orientation=landscape',
     tags: ['DataQ', 'Disputes', 'FMCSA', 'Violations'],
-    metaDescription: 'Learn the DataQ dispute process step by step. See what evidence you need, common mistakes carriers make, and how FleetGuard achieves a 78% success rate on violation removals.',
+    metaDescription: 'Learn the DataQ dispute process step by step. See what evidence you need, common mistakes carriers make, and how ELD Sentry achieves a 78% success rate on violation removals.',
     content: `
 <h2>What Is DataQ?</h2>
 <p>DataQ is the FMCSA's online system that allows motor carriers and drivers to request a review of information recorded in the Motor Carrier Management Information System (MCMIS). If you believe a violation, crash, or inspection is incorrect or unfairly assigned, you can file a DataQ dispute to have it reviewed and potentially removed.</p>
 
-<p>DataQ disputes are one of the most effective tools for improving your CSA score — but most carriers do not use them correctly. The national success rate for self-filed DataQ disputes is approximately 35%. FleetGuard's success rate is 78%.</p>
+<p>DataQ disputes are one of the most effective tools for improving your CSA score — but most carriers do not use them correctly. The national success rate for self-filed DataQ disputes is approximately 35%. ELD Sentry's success rate is 78%.</p>
 
 <h2>What Can You Dispute Through DataQ?</h2>
 
@@ -462,7 +462,7 @@ export const blogPosts: BlogPost[] = [
 <li>Violations where the driver was not the carrier's employee at the time</li>
 </ul>
 
-<p>FleetGuard reviews every violation on your record and flags the ones with the highest probability of successful dispute.</p>
+<p>ELD Sentry reviews every violation on your record and flags the ones with the highest probability of successful dispute.</p>
 
 <h3>Step 2: Gather Evidence</h3>
 <p>DataQ disputes live or die on evidence. You need documentation that proves the violation is incorrect. Common evidence includes:</p>
@@ -494,7 +494,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>Step 5: Appeal (If Necessary)</h3>
-<p>If the state upholds the violation, you can appeal to FMCSA headquarters. This requires a more formal legal argument and additional evidence. FleetGuard handles appeals for Enterprise clients.</p>
+<p>If the state upholds the violation, you can appeal to FMCSA headquarters. This requires a more formal legal argument and additional evidence. ELD Sentry handles appeals for Enterprise clients.</p>
 
 <h2>Common DataQ Mistakes Carriers Make</h2>
 
@@ -508,9 +508,9 @@ export const blogPosts: BlogPost[] = [
 <p>Filing frivolous disputes damages your credibility with FMCSA. Focus on the violations with the strongest evidence and the highest point value.</p>
 
 <h3>Mistake 4: Poor Documentation</h3>
-<p>A blurry photo or an incomplete ELD printout will not convince a state reviewer. FleetGuard prepares professional evidence packages with clear timelines, annotated screenshots, and legal citations.</p>
+<p>A blurry photo or an incomplete ELD printout will not convince a state reviewer. ELD Sentry prepares professional evidence packages with clear timelines, annotated screenshots, and legal citations.</p>
 
-<h2>How FleetGuard Handles DataQ Disputes</h2>
+<h2>How ELD Sentry Handles DataQ Disputes</h2>
 
 <p>Our DataQ dispute service is included in Fleet and Enterprise plans. Here is what we do:</p>
 
@@ -525,7 +525,7 @@ export const blogPosts: BlogPost[] = [
 <p>Our 78% success rate is not luck — it is process. We know what evidence works, what language works, and which states are most responsive.</p>
 
 <h2>Start Disputing Today</h2>
-<p>Every incorrect violation on your record is costing you money, insurance points, and CSA score percentile. <a href="/contact">Contact FleetGuard</a> for a free violation audit and see how many violations we can remove from your record.</p>
+<p>Every incorrect violation on your record is costing you money, insurance points, and CSA score percentile. <a href="/contact">Contact ELD Sentry</a> for a free violation audit and see how many violations we can remove from your record.</p>
     `,
   },
   {
@@ -610,7 +610,7 @@ export const blogPosts: BlogPost[] = [
 <p>Do not wait for the audit. Establish your driver qualification process, HOS monitoring, maintenance program, and drug testing policy before you start operating.</p>
 
 <h3>Step 2: Use an ELD from Day One</h3>
-<p>ELD compliance is not optional. Choose a reliable ELD provider and train every driver on proper use. FleetGuard works with all major ELD providers and can monitor your HOS data in real time.</p>
+<p>ELD compliance is not optional. Choose a reliable ELD provider and train every driver on proper use. ELD Sentry works with all major ELD providers and can monitor your HOS data in real time.</p>
 
 <h3>Step 3: Create a Maintenance Schedule</h3>
 <p>Document every inspection, repair, and service. Use a digital system if possible — paper records get lost and damaged.</p>
@@ -619,14 +619,14 @@ export const blogPosts: BlogPost[] = [
 <p>Document all training. HOS rules, vehicle inspection procedures, accident reporting, and hazmat handling (if applicable). Investigators will ask for training records.</p>
 
 <h3>Step 5: Run a Mock Audit</h3>
-<p>Before FMCSA arrives, have a compliance professional review your files. FleetGuard offers new entrant audit preparation as a standalone service. We review your files, identify gaps, and help you fix them before the real audit.</p>
+<p>Before FMCSA arrives, have a compliance professional review your files. ELD Sentry offers new entrant audit preparation as a standalone service. We review your files, identify gaps, and help you fix them before the real audit.</p>
 
 <h2>What Happens If You Fail?</h2>
 <p>A failed new entrant audit results in a Conditional or Unsatisfactory safety rating. You have 60 days to correct the deficiencies and request a re-audit. If you fail the re-audit, your operating authority can be revoked.</p>
 
 <p>The cost of failure is not just fines — it is the loss of your business. Most brokers and shippers will not work with a carrier that has a Conditional or Unsatisfactory rating.</p>
 
-<h2>FleetGuard New Entrant Services</h2>
+<h2>ELD Sentry New Entrant Services</h2>
 <p>We offer a dedicated new entrant package that includes:</p>
 <ul>
 <li>Complete driver qualification file setup</li>
@@ -686,7 +686,7 @@ export const blogPosts: BlogPost[] = [
 <p>ELD falsification is the fastest way to a conditional rating. Real-time monitoring compares ELD data against dispatch records, fuel stops, and toll data to detect inconsistencies. If a driver's ELD shows them parked but your fuel card was used 200 miles away, you know there is a problem.</p>
 
 <h2>What Real-Time Monitoring Looks Like</h2>
-<p>FleetGuard's real-time monitoring system integrates with your ELD provider and checks every driver's status every 15 minutes. Here is what we monitor:</p>
+<p>ELD Sentry's real-time monitoring system integrates with your ELD provider and checks every driver's status every 15 minutes. Here is what we monitor:</p>
 
 <ul>
 <li><strong>HOS limits</strong> — Driving time, on-duty time, break compliance, weekly limits</li>
@@ -709,7 +709,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Total cost: $66,364</strong></li>
 </ul>
 
-<p>Now the same fleet with FleetGuard real-time monitoring:</p>
+<p>Now the same fleet with ELD Sentry real-time monitoring:</p>
 <ul>
 <li>15 trucks at $80/truck/month = $14,400/year</li>
 <li>73% reduction in violations = 3 violations/year</li>
@@ -722,10 +722,10 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Net savings: $46,423 per year.</strong></p>
 
 <h2>ELD Provider Compatibility</h2>
-<p>FleetGuard integrates with all major ELD providers including Motive (KeepTruckin), Samsara, GeoTab, Verizon Connect, Omnitracs, and PeopleNet. Setup takes less than 24 hours and requires no hardware installation.</p>
+<p>ELD Sentry integrates with all major ELD providers including Motive (KeepTruckin), Samsara, GeoTab, Verizon Connect, Omnitracs, and PeopleNet. Setup takes less than 24 hours and requires no hardware installation.</p>
 
 <h2>Get Started</h2>
-<p>Real-time ELD monitoring is not a luxury — it is insurance against the most common and expensive violations in trucking. <a href="/contact">Contact FleetGuard</a> to set up monitoring for your fleet.</p>
+<p>Real-time ELD monitoring is not a luxury — it is insurance against the most common and expensive violations in trucking. <a href="/contact">Contact ELD Sentry</a> to set up monitoring for your fleet.</p>
     `,
   },
   {
@@ -800,7 +800,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Step 4: Fix the Root Cause</h3>
 <p>If unassigned miles are caused by driver forgetfulness, implement a pre-trip checklist that includes ELD login. If they are caused by ELD malfunctions, contact your ELD provider for a fix or replacement.</p>
 
-<h2>How FleetGuard Handles Unassigned Miles</h2>
+<h2>How ELD Sentry Handles Unassigned Miles</h2>
 <p>Unassigned miles resolution is included in our Fleet and Enterprise plans. Here is our process:</p>
 
 <ul>
@@ -816,7 +816,7 @@ export const blogPosts: BlogPost[] = [
 <h2>The Bottom Line</h2>
 <p>Unassigned miles are not a minor paperwork issue — they are a direct path to DOT intervention. A carrier with significant unassigned driving time is essentially inviting a compliance audit. The good news: unassigned miles are completely preventable with proper monitoring and process discipline.</p>
 
-<p><a href="/safety-check">Check your DOT number</a> to see if unassigned miles are already on your record, or <a href="/contact">contact FleetGuard</a> to set up daily unassigned miles monitoring.</p>
+<p><a href="/safety-check">Check your DOT number</a> to see if unassigned miles are already on your record, or <a href="/contact">contact ELD Sentry</a> to set up daily unassigned miles monitoring.</p>
     `,
   },
   {
@@ -903,7 +903,7 @@ export const blogPosts: BlogPost[] = [
 <h2>How to Lower Your Insurance Costs Through CSA Improvement</h2>
 
 <h3>1. Dispute Incorrect Violations</h3>
-<p>Every incorrect violation on your record is inflating your CSA score and your insurance premium. DataQ disputes can remove these violations and lower your percentile. FleetGuard has a 78% success rate on DataQ disputes.</p>
+<p>Every incorrect violation on your record is inflating your CSA score and your insurance premium. DataQ disputes can remove these violations and lower your percentile. ELD Sentry has a 78% success rate on DataQ disputes.</p>
 
 <h3>2. Fix Root Causes</h3>
 <p>Do not just react to violations — prevent them. Real-time HOS monitoring, daily logbook scrubbing, and proactive maintenance programs address the underlying causes of high CSA scores.</p>
@@ -914,7 +914,7 @@ export const blogPosts: BlogPost[] = [
 <h3>4. Shop with Your New Score</h3>
 <p>After improving your CSA score, get quotes from multiple carriers. A 20-point percentile drop can qualify you for a different tier of coverage with significantly better rates.</p>
 
-<h2>The FleetGuard Approach</h2>
+<h2>The ELD Sentry Approach</h2>
 <p>We do not just monitor compliance — we improve the numbers that matter to your bottom line. Our clients see an average 35% improvement in CSA percentile within 6 months, which directly translates to lower insurance premiums.</p>
 
 <p>Here is how we do it:</p>
@@ -929,7 +929,7 @@ export const blogPosts: BlogPost[] = [
 <p>Our 78% success rate is not luck — it is process. We know what evidence works, what language works, and which states are most responsive.</p>
 
 <h2>Calculate Your Savings</h2>
-<p>Want to know what your CSA score is costing you in insurance premiums? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact FleetGuard</a> for a custom analysis of your potential savings.</p>
+<p>Want to know what your CSA score is costing you in insurance premiums? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact ELD Sentry</a> for a custom analysis of your potential savings.</p>
     `,
   },
 ];

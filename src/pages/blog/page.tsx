@@ -38,7 +38,7 @@ export default function BlogPage() {
       {/* Hero */}
       <section className="bg-[#0F172A] pt-32 pb-16 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">FleetGuard Insights</span>
+          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">ELD Sentry Insights</span>
           <h1 className="text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
             Compliance Knowledge for Fleet Owners
           </h1>
@@ -237,7 +237,7 @@ export default function BlogPage() {
             Want Personalized Compliance Advice?
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            Every fleet is different. Talk to a FleetGuard specialist about your specific DOT number, CSA score, and compliance challenges.
+            Every fleet is different. Talk to an ELD Sentry specialist about your DOT number, CSA score, and compliance challenges.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
