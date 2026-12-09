@@ -73,8 +73,8 @@ export default function Hero() {
                 <div className="w-6 h-6 flex items-center justify-center bg-[#F97316] rounded-full shrink-0">
                   <i className="ri-sparkling-2-line text-white text-xs"></i>
                 </div>
-                <span className="text-white text-xs font-black tracking-wide">Sparkle ELD</span>
-                <span className="text-[#F97316] text-xs font-semibold">#1 Preferred</span>
+                <span className="text-white text-xs font-black tracking-wide">ELD Sentry</span>
+                <span className="text-[#F97316] text-xs font-semibold">24/7 Monitoring</span>
                 <span className="w-1.5 h-1.5 bg-[#F97316] rounded-full animate-pulse"></span>
               </div>
               <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-slate-400 text-xs font-semibold px-3 py-1.5 rounded-full">
@@ -171,7 +171,7 @@ export default function Hero() {
               <div className="w-3.5 h-3.5 flex items-center justify-center">
                 <i className="ri-sparkling-2-line text-[#F97316]"></i>
               </div>
-              <span>We work inside <strong className="text-[#F97316] font-semibold">Sparkle</strong>, Motive, Samsara, GeoTab &amp; all major ELDs</span>
+              <span>We work inside Motive, Samsara, GeoTab &amp; all major ELD platforms</span>
               <span className="text-slate-700">·</span>
               <span>No contracts · No hardware changes</span>
             </div>

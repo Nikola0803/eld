@@ -2,11 +2,11 @@ import { useState } from 'react';
 
 const faqs = [
   {
-    q: 'Why do you prefer Sparkle ELD over other devices?',
-    a: 'Sparkle is an ELD hardware and software provider — just like Motive, Samsara, or GeoTab. The difference is that Sparkle\'s platform is exceptionally compliance-friendly: the dashboard is clean, the data export is granular, and the log correction workflow is the most efficient we\'ve worked in. That\'s why we recommend it to new clients who are still choosing an ELD. But if you already have a different device, don\'t switch — we\'ll log in and work inside whatever you have.',
+    q: 'Do you require a specific ELD provider?',
+    a: 'No. ELD Sentry works with major ELD platforms such as Motive, Samsara, and GeoTab. If you already have a different device, you do not need to switch — we log in and work inside the system you already use.',
   },
   {
-    q: 'Does FleetGuard work with Motive (formerly KeepTruckin)?',
+    q: 'Does ELD Sentry work with Motive (formerly KeepTruckin)?',
     a: 'Yes. Motive is one of the most common ELD devices we work in. Your drivers keep their Motive hardware exactly as-is. We get access to your Motive fleet portal, log in daily, monitor all driver HOS in real time, fix log errors, and communicate directly with drivers when corrections are needed — all through the Motive system you already use.',
   },
   {

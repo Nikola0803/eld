@@ -11,7 +11,7 @@ export default function BlogSection() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
           <div>
-            <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">FleetGuard Insights</span>
+            <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">ELD Sentry Insights</span>
             <h2 className="text-3xl font-black text-[#0F172A] mt-2" style={{ fontFamily: "'Inter', sans-serif" }}>
               Compliance Knowledge
             </h2>

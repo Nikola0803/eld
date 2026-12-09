@@ -40,7 +40,7 @@ export default function Roadmap() {
         <div className="text-center mb-16">
           <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">What's Coming</span>
           <h2 className="text-4xl lg:text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
-            The FleetGuard Roadmap
+            The ELD Sentry Roadmap
           </h2>
           <p className="text-slate-400 text-lg max-w-xl mx-auto">
             We're building the full-stack compliance infrastructure every carrier needs. Here's what's next.

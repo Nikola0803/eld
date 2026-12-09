@@ -185,11 +185,11 @@ export default function CostOfCompliance() {
               </div>
             </div>
 
-            {/* Right: vs. FleetGuard cost */}
+            {/* Right: versus ELD Sentry cost */}
             <div className="lg:w-80 bg-[#F97316] p-8 lg:p-10 flex flex-col justify-between">
               <div>
                 <p className="text-orange-100 text-xs font-bold uppercase tracking-widest mb-3">
-                  vs. FleetGuard cost
+                  vs. ELD Sentry cost
                 </p>
                 <p className="text-white text-4xl font-black leading-none mb-1">
                   ${(149 * fleetSizes[selected].multiplier).toLocaleString()}

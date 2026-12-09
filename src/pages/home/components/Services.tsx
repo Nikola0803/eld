@@ -18,9 +18,9 @@ const services: Service[] = [
     icon: 'ri-radar-line',
     title: 'Real-Time HOS Monitoring',
     subtitle: 'Hours of Service | 24/7 Coverage',
-    description: 'Powered by Sparkle — our primary compliance platform — we monitor your entire fleet\'s Hours of Service in real time, across every driver, every shift. We catch violations before they become citations.',
+    description: 'ELD Sentry monitors your entire fleet\'s Hours of Service in real time, across every driver and every shift. We catch violations before they become citations.',
     features: [
-      'Sparkle-powered live HOS dashboard',
+      'Live HOS monitoring dashboard',
       'Proactive violation alerts',
       'Pre-trip & post-trip review',
       'Cycle reset management',

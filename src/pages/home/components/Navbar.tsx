@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import BrandLogo from '../../../components/BrandLogo';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -19,13 +20,8 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 cursor-pointer">
-          <div className="w-8 h-8 bg-[#F97316] rounded-md flex items-center justify-center">
-            <i className="ri-truck-line text-white text-lg"></i>
-          </div>
-          <span className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "'Inter', sans-serif" }}>
-            Fleet<span className="text-[#F97316]">Guard</span>
-          </span>
+        <Link to="/" className="flex items-center cursor-pointer" aria-label="ELD Sentry home">
+          <BrandLogo compact />
         </Link>
 
         {/* Desktop Nav */}

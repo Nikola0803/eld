@@ -5,10 +5,10 @@ const steps = [
     number: '01',
     icon: 'ri-plug-line',
     title: 'You Keep Your ELD',
-    subtitle: 'Sparkle, Motive, Samsara, GeoTab — whatever you have',
+    subtitle: 'Motive, Samsara, GeoTab — whatever you have',
     description:
-      'No hardware swaps, no new devices, zero driver disruption. You keep the ELD you already own. We access your existing ELD platform — Sparkle is our #1 preferred device, but we work inside every major system — and get to work immediately.',
-    details: ['Keep your existing hardware', 'Sparkle is our top pick', 'All FMCSA-registered ELDs supported', 'Onboarding in under 24 hrs'],
+      'No hardware swaps, no new devices, zero driver disruption. You keep the ELD you already own. We access your existing ELD platform, work inside every major system, and get to work immediately.',
+    details: ['Keep your existing hardware', 'All major platforms supported', 'All FMCSA-registered ELDs supported', 'Onboarding in under 24 hrs'],
     color: '#F97316',
     connectorLabel: 'We log in to your ELD',
     featured: false,
@@ -17,7 +17,7 @@ const steps = [
     number: '02',
     icon: 'ri-sparkling-2-line',
     title: 'We Monitor Inside Your ELD',
-    subtitle: 'Sparkle preferred · All major platforms supported',
+    subtitle: 'All major ELD platforms supported',
     description:
       'Our compliance team logs into your ELD platform every day and watches your entire fleet in real time. We track live HOS status, catch unassigned drive time the moment it appears, intercept pre-violation conditions, and flag anything that could damage your CSA score — before a DOT officer ever sees it.',
     details: ['Live HOS monitoring inside your ELD', 'Unassigned mileage detection', 'Pre-violation early interception', 'Full fleet visibility, 24/7'],
@@ -100,7 +100,7 @@ export default function HowItWorks() {
             className="text-4xl lg:text-5xl font-black text-white mt-2 mb-5 leading-tight"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            How FleetGuard Works
+            How ELD Sentry Works
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed">
             You keep your ELD hardware. We log in, monitor your drivers, fix every error,
@@ -110,8 +110,8 @@ export default function HowItWorks() {
           {/* ELD device pills */}
           <div className="flex flex-wrap items-center justify-center gap-3 mt-8">
             <div className="inline-flex items-center gap-2 bg-[#F97316]/15 border border-[#F97316]/40 text-[#F97316] text-xs font-black px-4 py-1.5 rounded-full">
-              <i className="ri-sparkling-2-line text-xs"></i>
-              Sparkle — #1 Preferred
+              <i className="ri-radar-line text-xs"></i>
+              ELD Sentry Monitoring
             </div>
             {['Motive', 'Samsara', 'GeoTab', 'Verizon Connect', 'Omnitracs'].map((eld) => (
               <div
@@ -187,7 +187,7 @@ export default function HowItWorks() {
                     >
                       {step.featured && (
                         <div className="absolute top-4 right-4 bg-[#F97316] text-white text-[9px] font-black uppercase tracking-widest px-3 py-1 rounded-full">
-                          Sparkle Preferred
+                          ELD Sentry Monitoring
                         </div>
                       )}
 
@@ -259,7 +259,7 @@ export default function HowItWorks() {
         <div className="mt-20 rounded-2xl overflow-hidden relative">
           <img
             src="https://readdy.ai/api/search-image?query=dark%20industrial%20trucking%20logistics%20command%20center%20background%20with%20glowing%20data%20screens%20and%20orange%20accent%20lighting%2C%20abstract%20technology%2C%20dramatic%20cinematic%20lighting%2C%20high%20contrast%2C%20no%20people%2C%20wide%20panoramic%20format%2C%20deep%20navy%20and%20slate%20colors&width=1200&height=200&seq=hiw-cta-bg&orientation=landscape"
-            alt="FleetGuard compliance workflow"
+            alt="ELD Sentry compliance workflow"
             className="absolute inset-0 w-full h-full object-cover object-top opacity-20"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0F172A] via-[#0F172A]/80 to-[#0F172A]" />

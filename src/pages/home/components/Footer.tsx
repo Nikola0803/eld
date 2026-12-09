@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import BrandLogo from '../../../components/BrandLogo';
 
 const footerLinks = {
   Services: [
@@ -9,7 +10,7 @@ const footerLinks = {
     { label: 'DataQ Disputes', href: '/contact' },
   ],
   Company: [
-    { label: 'About FleetGuard', href: '/about' },
+    { label: 'About ELD Sentry', href: '/about' },
     { label: 'Our Team', href: '/team' },
     { label: 'Careers', href: '/careers' },
     { label: 'Blog', href: '/blog' },
@@ -55,13 +56,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand column */}
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-2 mb-4 cursor-pointer">
-              <div className="w-8 h-8 bg-[#F97316] rounded-md flex items-center justify-center">
-                <i className="ri-truck-line text-white text-lg"></i>
-              </div>
-              <span className="text-white font-bold text-xl tracking-tight" style={{ fontFamily: "'Inter', sans-serif" }}>
-                Fleet<span className="text-[#F97316]">Guard</span>
-              </span>
+            <Link to="/" className="flex items-center mb-4 cursor-pointer" aria-label="ELD Sentry home">
+              <BrandLogo />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
               US-based trucking compliance specialists. We manage the logs so you can manage the miles.
@@ -113,7 +109,7 @@ export default function Footer() {
       <div className="border-t border-slate-700 px-6 py-6">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-xs">
-            &copy; {new Date().getFullYear()} FleetGuard Compliance LLC. All rights reserved. DOT Compliance Agency | Outsourced ELD Support | FMCSA Logbook Auditing
+            &copy; {new Date().getFullYear()} ELD Sentry Logistics. All rights reserved. DOT Compliance Agency | Outsourced ELD Support | FMCSA Logbook Auditing
           </p>
           <div className="flex items-center gap-3">
             {['ri-linkedin-fill', 'ri-twitter-x-fill', 'ri-facebook-fill', 'ri-youtube-fill'].map((icon) => (

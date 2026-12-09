@@ -1,20 +1,20 @@
 const testimonials = [
   {
-    quote: "We had 3 HOS violations in one quarter before FleetGuard. Zero in the 18 months since. The daily logbook scrubbing alone has paid for itself 10x over.",
+    quote: "We had 3 HOS violations in one quarter before ELD Sentry. Zero in the 18 months since. The daily logbook scrubbing alone has paid for itself 10x over.",
     name: "Marcus T.",
     role: "Owner-Operator, 2 trucks",
     location: "Atlanta, GA",
     avatar: "https://readdy.ai/api/search-image?query=professional%20male%20truck%20driver%20headshot%20portrait%2C%20confident%20look%2C%20neutral%20background%2C%20realistic%20photo%2C%20warm%20lighting%2C%20high%20resolution%2C%20dark%20hair%2C%20around%2040%20years%20old&width=80&height=80&seq=avatar001&orientation=squarish",
   },
   {
-    quote: "Our New Entrant Safety Audit was scheduled and I panicked. FleetGuard had our files audit-ready in 72 hours and coached every driver. We passed first try.",
+    quote: "Our New Entrant Safety Audit was scheduled and I panicked. ELD Sentry had our files audit-ready in 72 hours and coached every driver. We passed first try.",
     name: "Sandra R.",
     role: "Fleet Manager, 12 trucks",
     location: "Houston, TX",
     avatar: "https://readdy.ai/api/search-image?query=professional%20female%20fleet%20manager%20headshot%20portrait%2C%20business%20casual%20attire%2C%20confident%20smile%2C%20neutral%20office%20background%2C%20realistic%20photo%2C%20warm%20lighting%2C%20around%2035%20years%20old&width=80&height=80&seq=avatar002&orientation=squarish",
   },
   {
-    quote: "I was losing thousands in CSA score violations every month with Samsara doing nothing about it. FleetGuard monitors 24/7. They called me at 2am to catch an unassigned segment before it became a citation.",
+    quote: "I was losing thousands in CSA score violations every month with Samsara doing nothing about it. ELD Sentry monitors 24/7. They called me at 2am to catch an unassigned segment before it became a citation.",
     name: "Derrick W.",
     role: "Owner, 7 trucks",
     location: "Chicago, IL",
@@ -23,7 +23,7 @@ const testimonials = [
 ];
 
 const logos = [
-  { name: 'Sparkle', icon: 'ri-sparkling-2-line', primary: true },
+  { name: 'ELD Sentry', icon: 'ri-radar-line', primary: true },
   { name: 'Motive', icon: 'ri-broadcast-line', primary: false },
   { name: 'Samsara', icon: 'ri-wifi-line', primary: false },
   { name: 'GeoTab', icon: 'ri-map-2-line', primary: false },
