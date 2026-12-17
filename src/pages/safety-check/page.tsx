@@ -30,7 +30,7 @@ const steps = [
   {
     icon: 'ri-shield-check-line',
     title: 'Get a Fix Plan',
-    desc: 'If violations are found, we show you exactly how FleetGuard can resolve them — starting at $90/truck/mo.',
+    desc: 'If violations are found, we show you exactly how FleetGuard can resolve them — starting at $150/truck/mo.',
   },
 ];
 
@@ -175,7 +175,7 @@ export default function SafetyCheckPage() {
                   { label: 'Average fine per critical HOS violation', value: '$2,840' },
                   { label: 'Average fine for false logbook entry', value: '$3,200' },
                   { label: 'Average total cost of a compliance audit', value: '$14,200' },
-                  { label: 'Cost of FleetGuard per truck per month', value: '$90' },
+                  { label: 'Cost of FleetGuard per truck per month', value: '$150' },
                   { label: 'Months to break even vs. one audit', value: '< 1 month' },
                 ].map((row) => (
                   <div key={row.label} className="flex items-center justify-between py-3 border-b border-slate-700/40 last:border-0">
@@ -202,14 +202,14 @@ export default function SafetyCheckPage() {
             Already Saw Your Report?
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            If you found violations, don't wait for FMCSA to find them first. FleetGuard resolves violations, disputes bad DataQ entries, and keeps your CSA score clean — starting at $90/truck/mo.
+            If you found violations, don't wait for FMCSA to find them first. FleetGuard resolves violations, disputes bad DataQ entries, and keeps your CSA score clean — starting at $150/truck/mo.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/contact"
               className="bg-[#F97316] hover:bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block"
             >
-              Fix My Compliance — $90/mo
+              Fix My Compliance — $150/mo
             </Link>
             <Link
               to="/pricing"
