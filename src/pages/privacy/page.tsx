@@ -132,7 +132,7 @@ export default function PrivacyPage() {
               <p className="text-slate-700 text-sm font-medium mb-1">Sentry Logistics Compliance LLC</p>
               <p className="text-slate-500 text-sm">Dallas, TX</p>
               <p className="text-slate-500 text-sm">Email: privacy@sentrylogistics.com</p>
-              <p className="text-slate-500 text-sm">Phone: +1 (800) 555-0199</p>
+              <p className="text-slate-500 text-sm">Phone: +1 (541) 216-5007</p>
             </div>
           </div>
         </div>

@@ -93,7 +93,7 @@ export default function ContactPage() {
                 <h3 className="text-white font-bold mb-5 text-sm">Contact Information</h3>
                 <div className="space-y-4">
                   {[
-                    { icon: 'ri-phone-line', label: '24/7 Driver Support', value: '+1 (800) 555-0199', href: 'tel:+18005550199' },
+                    { icon: 'ri-phone-line', label: '24/7 Driver Support', value: '+1 (541) 216-5007', href: 'tel:+15412165007' },
                     { icon: 'ri-mail-line', label: 'Email Us', value: 'compliance@sentrylogistics.com', href: 'mailto:compliance@sentrylogistics.com' },
                     { icon: 'ri-map-pin-line', label: 'Headquarters', value: 'Dallas, TX', href: null },
                     { icon: 'ri-time-line', label: 'Response Time', value: 'Within 2 business hours', href: null },

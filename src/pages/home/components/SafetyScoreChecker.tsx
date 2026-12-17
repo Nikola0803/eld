@@ -219,7 +219,7 @@ function downloadPdfReport(report: SafetyReport) {
 
   <div class="cta-box">
     <div class="cta-title">Ready to Fix This? — $150/truck/mo</div>
-    <div class="cta-sub">Visit sentrylogistics.com/contact or call 1-800-555-0199 to get started today</div>
+    <div class="cta-sub">Visit sentrylogistics.com/contact or call 1-541-216-5007 to get started today</div>
   </div>
 
   <div class="footer">This report is generated from publicly available FMCSA SMS data. Sentry Logistics is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Sentry Logistics.</div>

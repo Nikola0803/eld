@@ -151,11 +151,11 @@ export default function PressPage() {
               press@sentrylogistics.com
             </a>
             <a
-              href="tel:+18005550199"
+              href="tel:+15412165007"
               className="border-2 border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white px-8 py-3 rounded-full font-bold text-sm transition-all cursor-pointer whitespace-nowrap inline-flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line" />
-              +1 (800) 555-0199
+              +1 (541) 216-5007
             </a>
           </div>
         </div>
