@@ -185,7 +185,7 @@ export default function RoadsideInspectionPage() {
             Train your drivers before inspectors do
           </h2>
           <p className="text-orange-100 text-base mb-8">
-            FleetGuard provides driver training materials, 24/7 support, and real-time coaching to help your team pass inspections and avoid violations.
+            Sentry Logistics provides driver training materials, 24/7 support, and real-time coaching to help your team pass inspections and avoid violations.
           </p>
           <Link to="/contact" className="bg-white text-[#F97316] hover:bg-orange-50 px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">
             Set Up Driver Training

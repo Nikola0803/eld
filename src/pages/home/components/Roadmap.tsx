@@ -3,28 +3,28 @@ const upcoming = [
     icon: 'ri-navigation-line',
     title: 'Smart Dispatch',
     description: 'AI-optimized route planning that respects HOS cycles, maximizes drive time, and auto-assigns loads based on driver availability and CSA score risk.',
-    eta: 'Q3 2025',
+    eta: 'Q1 2027',
     color: '#F97316',
   },
   {
     icon: 'ri-tools-line',
     title: 'Predictive Maintenance',
     description: 'Fleet maintenance scheduling powered by mileage, engine data, and inspection history — stop breakdowns before they create roadside compliance events.',
-    eta: 'Q4 2025',
+    eta: 'Q2 2027',
     color: '#10B981',
   },
   {
     icon: 'ri-robot-line',
     title: 'AI Logbook Co-Pilot',
     description: 'Driver-facing assistant that provides real-time HOS coaching, flags duty status errors before submission, and learns from your fleet\'s violation patterns.',
-    eta: 'Q1 2026',
+    eta: 'Q3 2027',
     color: '#8B5CF6',
   },
   {
     icon: 'ri-bar-chart-grouped-line',
     title: 'Fleet Intelligence Dashboard',
     description: 'Executive-level CSA score analytics, violation trend analysis, and benchmarking against industry peers — all in one command center portal.',
-    eta: 'Q2 2026',
+    eta: 'Q4 2027',
     color: '#06B6D4',
   },
 ];
@@ -40,7 +40,7 @@ export default function Roadmap() {
         <div className="text-center mb-16">
           <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">What's Coming</span>
           <h2 className="text-4xl lg:text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
-            The ELD Sentry Roadmap
+            The Sentry Logistics Roadmap
           </h2>
           <p className="text-slate-400 text-lg max-w-xl mx-auto">
             We're building the full-stack compliance infrastructure every carrier needs. Here's what's next.

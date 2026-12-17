@@ -30,7 +30,7 @@ const steps = [
   {
     icon: 'ri-shield-check-line',
     title: 'Get a Fix Plan',
-    desc: 'If violations are found, we show you exactly how FleetGuard can resolve them — starting at $150/truck/mo.',
+    desc: 'If violations are found, we show you exactly how Sentry Logistics can resolve them — starting at $150/truck/mo.',
   },
 ];
 
@@ -175,7 +175,7 @@ export default function SafetyCheckPage() {
                   { label: 'Average fine per critical HOS violation', value: '$2,840' },
                   { label: 'Average fine for false logbook entry', value: '$3,200' },
                   { label: 'Average total cost of a compliance audit', value: '$14,200' },
-                  { label: 'Cost of FleetGuard per truck per month', value: '$150' },
+                  { label: 'Cost of Sentry Logistics per truck per month', value: '$150' },
                   { label: 'Months to break even vs. one audit', value: '< 1 month' },
                 ].map((row) => (
                   <div key={row.label} className="flex items-center justify-between py-3 border-b border-slate-700/40 last:border-0">
@@ -187,7 +187,7 @@ export default function SafetyCheckPage() {
               <div className="mt-6 bg-[#F97316]/10 border border-[#F97316]/20 rounded-xl p-4">
                 <p className="text-white text-xs font-bold mb-1">The math is simple.</p>
                 <p className="text-slate-400 text-xs leading-relaxed">
-                  One audit costs more than a year of FleetGuard. Most carriers get audited within 18 months of hitting the alert threshold.
+                  One audit costs more than a year of Sentry Logistics. Most carriers get audited within 18 months of hitting the alert threshold.
                 </p>
               </div>
             </div>
@@ -202,7 +202,7 @@ export default function SafetyCheckPage() {
             Already Saw Your Report?
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            If you found violations, don't wait for FMCSA to find them first. FleetGuard resolves violations, disputes bad DataQ entries, and keeps your CSA score clean — starting at $150/truck/mo.
+            If you found violations, don't wait for FMCSA to find them first. Sentry Logistics resolves violations, disputes bad DataQ entries, and keeps your CSA score clean — starting at $150/truck/mo.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

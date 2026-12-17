@@ -21,7 +21,7 @@ const basics = [
   },
   {
     title: 'Can I Improve My Score?',
-    content: 'Yes. CSA scores are fixable. Dispute incorrect violations through DataQ, fix root causes with real-time monitoring, and prevent new violations before they happen. Most FleetGuard clients see improvement within 90 days.',
+    content: 'Yes. CSA scores are fixable. Dispute incorrect violations through DataQ, fix root causes with real-time monitoring, and prevent new violations before they happen. Most Sentry Logistics clients see improvement within 90 days.',
   },
 ];
 
