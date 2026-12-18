@@ -144,7 +144,7 @@ function downloadPdfReport(report: SafetyReport) {
 <html>
 <head>
   <meta charset="UTF-8" />
-  <title>ELD Sentry Safety Risk Report — DOT ${report.dotNumber}</title>
+  <title>Fleet Sentry Safety Risk Report — DOT ${report.dotNumber}</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -214,15 +214,15 @@ function downloadPdfReport(report: SafetyReport) {
 
   <div class="ai-box">
     <div class="ai-title">AI Risk Assessment</div>
-    <div class="ai-text">You have <span class="red">${report.criticalViolations} critical violation${report.criticalViolations !== 1 ? 's' : ''}</span> in the last ${report.monthsAnalyzed} months. These will cost you an average of <strong>$${report.estimatedAuditCost.toLocaleString()}</strong> in an audit. ELD Sentry can resolve these violations and keep your CSA score clean for <strong>$90/truck/mo</strong> — less than the cost of a single violation.</div>
+    <div class="ai-text">You have <span class="red">${report.criticalViolations} critical violation${report.criticalViolations !== 1 ? 's' : ''}</span> in the last ${report.monthsAnalyzed} months. These will cost you an average of <strong>$${report.estimatedAuditCost.toLocaleString()}</strong> in an audit. Fleet Sentry can resolve these violations and keep your CSA score clean for <strong>$90/truck/mo</strong> — less than the cost of a single violation.</div>
   </div>
 
   <div class="cta-box">
     <div class="cta-title">Ready to Fix This? — $90/truck/mo</div>
-    <div class="cta-sub">Visit eldsentry.com/contact or call 1-800-555-0199 to get started today</div>
+    <div class="cta-sub">Visit fleetsentry.co/contact or call 1-800-555-0199 to get started today</div>
   </div>
 
-  <div class="footer">This report is generated from publicly available FMCSA SMS data. ELD Sentry is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} ELD Sentry Logistics.</div>
+  <div class="footer">This report is generated from publicly available FMCSA SMS data. Fleet Sentry is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Fleet Sentry Logistics.</div>
 </body>
 </html>`;
 
@@ -333,7 +333,7 @@ function RiskReport({ report, onReset }: { report: SafetyReport; onReset: () => 
             <p className="text-slate-300 text-[11px] leading-relaxed">
               You have <span className="text-red-400 font-bold">{report.criticalViolations} critical violations</span> in the last {report.monthsAnalyzed} months.
               These will cost you an average of <span className="text-[#F97316] font-bold">${report.estimatedAuditCost.toLocaleString()}</span> in an audit.
-              ELD Sentry can fix this for <span className="text-emerald-400 font-bold">$90/mo</span>.
+              Fleet Sentry can fix this for <span className="text-emerald-400 font-bold">$90/mo</span>.
             </p>
           </div>
         </div>

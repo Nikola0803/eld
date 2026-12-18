@@ -3,10 +3,10 @@ import { useState } from 'react';
 const faqs = [
   {
     q: 'Do you require a specific ELD provider?',
-    a: 'No. ELD Sentry works with major ELD platforms such as Motive, Samsara, and GeoTab. If you already have a different device, you do not need to switch — we log in and work inside the system you already use.',
+    a: 'No. Fleet Sentry works with major ELD platforms such as Motive, Samsara, and GeoTab. If you already have a different device, you do not need to switch — we log in and work inside the system you already use.',
   },
   {
-    q: 'Does ELD Sentry work with Motive (formerly KeepTruckin)?',
+    q: 'Does Fleet Sentry work with Motive (formerly KeepTruckin)?',
     a: 'Yes. Motive is one of the most common ELD devices we work in. Your drivers keep their Motive hardware exactly as-is. We get access to your Motive fleet portal, log in daily, monitor all driver HOS in real time, fix log errors, and communicate directly with drivers when corrections are needed — all through the Motive system you already use.',
   },
   {

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ELD Sentry">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fleet Sentry">
   <rect width="64" height="64" rx="14" fill="#0F172A"/>
   <path d="M17 22c8-8 22-8 30 0M22 28c5-5 15-5 20 0M28 34c2-2 6-2 8 0" fill="none" stroke="#F97316" stroke-linecap="round" stroke-width="4"/>
   <path d="M18 39h11l7-7h10L32 51H18z" fill="#fff"/>
