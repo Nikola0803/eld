@@ -89,7 +89,7 @@ export default function ELDMandatePage() {
               FMCSA-Registered ELD Providers
             </h2>
             <p className="text-slate-500 text-sm mb-4">
-              FleetGuard integrates with all major ELD providers. Here are some of the most commonly used registered ELDs:
+              Fleet Sentry integrates with all major ELD providers. Here are some of the most commonly used registered ELDs:
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
               {providers.map((p) => (
@@ -109,7 +109,7 @@ export default function ELDMandatePage() {
             ELD compliance is not optional — but it does not have to be hard
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            FleetGuard monitors your ELD data in real time, catches malfunctions before they become violations, and resolves unassigned driving time daily.
+            Fleet Sentry monitors your ELD data in real time, catches malfunctions before they become violations, and resolves unassigned driving time daily.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact" className="bg-[#F97316] hover:bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">

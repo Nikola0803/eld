@@ -22,7 +22,7 @@ export default function PrivacyPage() {
         <div className="max-w-3xl mx-auto">
           <div className="prose prose-slate max-w-none">
             <p className="text-slate-600 text-sm leading-relaxed mb-8">
-              FleetGuard Compliance LLC (&ldquo;FleetGuard,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
+              Fleet Sentry Compliance LLC (&ldquo;Fleet Sentry,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">1. Information We Collect</h2>
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
               ))}
             </ul>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              To exercise these rights, contact us at privacy@fleetguard.com.
+              To exercise these rights, contact us at privacy@fleetsentry.co.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">6. Cookies and Tracking</h2>
@@ -129,10 +129,10 @@ export default function PrivacyPage() {
               If you have questions or concerns about this Privacy Policy or our data practices, please contact us:
             </p>
             <div className="bg-slate-50 rounded-xl p-5 border border-slate-100">
-              <p className="text-slate-700 text-sm font-medium mb-1">FleetGuard Compliance LLC</p>
+              <p className="text-slate-700 text-sm font-medium mb-1">Fleet Sentry Compliance LLC</p>
               <p className="text-slate-500 text-sm">Dallas, TX</p>
-              <p className="text-slate-500 text-sm">Email: privacy@fleetguard.com</p>
-              <p className="text-slate-500 text-sm">Phone: +1 (800) 555-0199</p>
+              <p className="text-slate-500 text-sm">Email: privacy@fleetsentry.co</p>
+              <p className="text-slate-500 text-sm">Phone: +1 (541) 216-5007</p>
             </div>
           </div>
         </div>

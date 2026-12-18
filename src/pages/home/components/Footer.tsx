@@ -25,7 +25,7 @@ const footerLinks = {
   ],
   Support: [
     { label: 'Contact Us', href: '/contact' },
-    { label: '24/7 Driver Hotline', href: 'tel:+18005550199' },
+    { label: '24/7 Driver Hotline', href: 'tel:+15412165007' },
     { label: 'Pricing', href: '/pricing' },
     { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Terms of Service', href: '/terms' },
@@ -63,11 +63,11 @@ export default function Footer() {
               US-based trucking compliance specialists. We manage the logs so you can manage the miles.
             </p>
             <a
-              href="tel:+18005550199"
+              href="tel:+15412165007"
               className="flex items-center gap-2 text-[#F97316] text-sm font-semibold hover:text-orange-400 transition-colors cursor-pointer"
             >
               <i className="ri-phone-fill"></i>
-              +1 (800) 555-0199
+              +1 (541) 216-5007
             </a>
             <p className="text-slate-500 text-xs mt-1">24/7 Driver Support</p>
           </div>

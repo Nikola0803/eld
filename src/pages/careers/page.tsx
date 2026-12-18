@@ -27,7 +27,7 @@ const openings = [
     department: 'Compliance',
     location: 'Remote (US)',
     type: 'Full-Time',
-    description: 'File and manage DataQ disputes for FleetGuard clients. Build evidence packages, write dispute explanations, and track cases through state review and appeal.',
+    description: 'File and manage DataQ disputes for Fleet Sentry clients. Build evidence packages, write dispute explanations, and track cases through state review and appeal.',
     requirements: ['3+ years in transportation law or compliance', 'Strong written communication skills', 'Familiarity with FMCSA DataQ system'],
   },
   {
@@ -51,7 +51,7 @@ const openings = [
     department: 'Engineering',
     location: 'Remote (US)',
     type: 'Full-Time',
-    description: 'Build and maintain integrations between FleetGuard and ELD providers. Develop APIs, data pipelines, and real-time monitoring systems.',
+    description: 'Build and maintain integrations between Fleet Sentry and ELD providers. Develop APIs, data pipelines, and real-time monitoring systems.',
     requirements: ['3+ years backend engineering experience', 'Experience with REST APIs and data pipelines', 'Python or Node.js preferred'],
   },
   {
@@ -72,7 +72,7 @@ export default function CareersPage() {
       {/* Hero */}
       <section className="pt-32 pb-14 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Join FleetGuard</span>
+          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Join Fleet Sentry</span>
           <h1 className="text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
             Careers
           </h1>
@@ -87,7 +87,7 @@ export default function CareersPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Why FleetGuard</span>
+              <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Why Fleet Sentry</span>
               <h2 className="text-4xl font-black text-[#0F172A] mt-3 mb-6" style={{ fontFamily: "'Inter', sans-serif" }}>
                 Work That Matters
               </h2>
@@ -112,7 +112,7 @@ export default function CareersPage() {
             <div>
               <img
                 src="https://readdy.ai/api/search-image?query=A%20modern%20remote%20work%20team%20video%20call%20with%20diverse%20professionals%20on%20laptop%20screens%2C%20clean%20home%20office%20setting%2C%20warm%20natural%20lighting%2C%20professional%20editorial%20photography%20style%2C%20cozy%20productive%20atmosphere&width=800&height=600&seq=careers001&orientation=landscape"
-                alt="FleetGuard remote team"
+                alt="Fleet Sentry remote team"
                 className="rounded-2xl w-full h-[400px] object-cover object-top"
               />
             </div>
@@ -143,7 +143,7 @@ export default function CareersPage() {
                     </div>
                   </div>
                   <a
-                    href="mailto:careers@fleetguard.com?subject=Application: "
+                    href="mailto:careers@fleetsentry.co?subject=Application: "
                     className="bg-[#F97316] hover:bg-orange-600 text-white px-6 py-2.5 rounded-full font-bold text-sm transition-all cursor-pointer whitespace-nowrap shrink-0 text-center"
                   >
                     Apply Now
@@ -171,7 +171,7 @@ export default function CareersPage() {
             We are always interested in meeting talented compliance professionals. Send us your resume and tell us what you bring to the table.
           </p>
           <a
-            href="mailto:careers@fleetguard.com"
+            href="mailto:careers@fleetsentry.co"
             className="bg-white text-[#F97316] hover:bg-orange-50 px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block"
           >
             Send General Application

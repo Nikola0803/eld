@@ -143,7 +143,7 @@ export default function FMCSAGuidePage() {
             Need help implementing these requirements?
           </h2>
           <p className="text-orange-100 text-base mb-8">
-            FleetGuard handles every item on this list for our clients. From driver qualification files to real-time HOS monitoring, we make compliance automatic.
+            Fleet Sentry handles every item on this list for our clients. From driver qualification files to real-time HOS monitoring, we make compliance automatic.
           </p>
           <Link to="/contact" className="bg-white text-[#F97316] hover:bg-orange-50 px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">
             Get a Free Compliance Assessment

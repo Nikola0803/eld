@@ -4,7 +4,7 @@ import Navbar from '@/pages/home/components/Navbar';
 import Footer from '@/pages/home/components/Footer';
 import { blogPosts, industryNewsPosts } from '@/mocks/blogData';
 
-const categories = ['All', 'Industry News', 'Compliance Basics', 'Audit Prep', 'Cost Analysis', 'DataQ', 'Technology'];
+const categories = ['All', 'Industry News', 'Compliance Basics', 'Audit Prep', 'Case Studies', 'Cost Analysis', 'DataQ', 'Technology'];
 
 export default function BlogPage() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -237,7 +237,7 @@ export default function BlogPage() {
             Want Personalized Compliance Advice?
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            Every fleet is different. Talk to an Fleet Sentry specialist about your DOT number, CSA score, and compliance challenges.
+            Every fleet is different. Talk to a Fleet Sentry specialist about your DOT number, CSA score, and compliance challenges.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

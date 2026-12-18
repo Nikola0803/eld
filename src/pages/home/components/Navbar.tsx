@@ -36,7 +36,7 @@ export default function Navbar() {
         {/* Right CTAs */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="tel:+18005550199"
+            href="tel:+15412165007"
             className="flex items-center gap-2 border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
@@ -68,7 +68,7 @@ export default function Navbar() {
           <Link to="/pricing" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Pricing</Link>
           <Link to="/pricing" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Pricing</Link>
           <Link to="/contact" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Contact</Link>
-          <a href="tel:+18005550199" className="bg-[#F97316] text-white px-4 py-2 rounded-full text-sm font-semibold text-center whitespace-nowrap cursor-pointer">
+          <a href="tel:+15412165007" className="bg-[#F97316] text-white px-4 py-2 rounded-full text-sm font-semibold text-center whitespace-nowrap cursor-pointer">
             24/7 Driver Support Line
           </a>
         </div>

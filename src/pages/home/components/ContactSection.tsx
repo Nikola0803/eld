@@ -55,8 +55,8 @@ export default function ContactSection() {
 
             <div className="space-y-6">
               {[
-                { icon: 'ri-phone-line', title: '24/7 Driver Support Line', value: '+1 (800) 555-0199' },
-                { icon: 'ri-mail-line', title: 'Email', value: 'compliance@fleetguard.com' },
+                { icon: 'ri-phone-line', title: '24/7 Driver Support Line', value: '+1 (541) 216-5007' },
+                { icon: 'ri-mail-line', title: 'Email', value: 'compliance@fleetsentry.co' },
                 { icon: 'ri-map-pin-line', title: 'Headquarters', value: 'Dallas, TX — Serving all 48 contiguous states' },
               ].map((item) => (
                 <div key={item.title} className="flex items-start gap-4">
