@@ -73,7 +73,7 @@ export default function Hero() {
                 <div className="w-6 h-6 flex items-center justify-center bg-[#F97316] rounded-full shrink-0">
                   <i className="ri-sparkling-2-line text-white text-xs"></i>
                 </div>
-                <span className="text-white text-xs font-black tracking-wide">Sentry Logistics</span>
+                <span className="text-white text-xs font-black tracking-wide">Fleet Sentry</span>
                 <span className="text-[#F97316] text-xs font-semibold">24/7 Monitoring</span>
                 <span className="w-1.5 h-1.5 bg-[#F97316] rounded-full animate-pulse"></span>
               </div>

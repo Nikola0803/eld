@@ -73,7 +73,7 @@ export default function CompliancePortalPage() {
                 An "unsatisfactory" rating can result in your operating authority being <strong>revoked within 45 days</strong>. Most carriers that fail do so because of logbook errors, missing DQF documents, or drug testing program gaps — all of which are 100% preventable.
               </p>
               <p className="text-slate-600 leading-relaxed mb-8">
-                Sentry Logistics's FMCSA logbook auditing team has guided over 200 carriers through New Entrant Safety Audits without a single failure. We know exactly what inspectors look for — because we're former industry compliance officers ourselves.
+                Fleet Sentry's FMCSA logbook auditing team has guided over 200 carriers through New Entrant Safety Audits without a single failure. We know exactly what inspectors look for — because we're former industry compliance officers ourselves.
               </p>
               <Link to="/contact" className="bg-[#F97316] hover:bg-orange-600 text-white px-8 py-3.5 rounded-full font-bold text-sm transition-all cursor-pointer whitespace-nowrap inline-flex items-center gap-2">
                 <i className="ri-shield-check-line"></i>

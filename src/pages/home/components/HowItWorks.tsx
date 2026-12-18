@@ -100,7 +100,7 @@ export default function HowItWorks() {
             className="text-4xl lg:text-5xl font-black text-white mt-2 mb-5 leading-tight"
             style={{ fontFamily: "'Inter', sans-serif" }}
           >
-            How Sentry Logistics Works
+            How Fleet Sentry Works
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed">
             You keep your ELD hardware. We log in, monitor your drivers, fix every error,
@@ -111,7 +111,7 @@ export default function HowItWorks() {
           <div className="flex flex-wrap items-center justify-center gap-3 mt-8">
             <div className="inline-flex items-center gap-2 bg-[#F97316]/15 border border-[#F97316]/40 text-[#F97316] text-xs font-black px-4 py-1.5 rounded-full">
               <i className="ri-radar-line text-xs"></i>
-              Sentry Logistics Monitoring
+              Fleet Sentry Monitoring
             </div>
             {['Motive', 'Samsara', 'GeoTab', 'Verizon Connect', 'Omnitracs'].map((eld) => (
               <div
@@ -187,7 +187,7 @@ export default function HowItWorks() {
                     >
                       {step.featured && (
                         <div className="absolute top-4 right-4 bg-[#F97316] text-white text-[9px] font-black uppercase tracking-widest px-3 py-1 rounded-full">
-                          Sentry Logistics Monitoring
+                          Fleet Sentry Monitoring
                         </div>
                       )}
 
@@ -259,7 +259,7 @@ export default function HowItWorks() {
         <div className="mt-20 rounded-2xl overflow-hidden relative">
           <img
             src="https://readdy.ai/api/search-image?query=dark%20industrial%20trucking%20logistics%20command%20center%20background%20with%20glowing%20data%20screens%20and%20orange%20accent%20lighting%2C%20abstract%20technology%2C%20dramatic%20cinematic%20lighting%2C%20high%20contrast%2C%20no%20people%2C%20wide%20panoramic%20format%2C%20deep%20navy%20and%20slate%20colors&width=1200&height=200&seq=hiw-cta-bg&orientation=landscape"
-            alt="Sentry Logistics compliance workflow"
+            alt="Fleet Sentry compliance workflow"
             className="absolute inset-0 w-full h-full object-cover object-top opacity-20"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0F172A] via-[#0F172A]/80 to-[#0F172A]" />

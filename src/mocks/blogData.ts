@@ -62,7 +62,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>FMCSA has indicated that speed limiter violations will be treated as vehicle maintenance violations under the SMS system, adding points to your Vehicle Maintenance BASIC. Carriers found to have tampered with speed limiters face civil penalties of up to $16,000 per violation.</p>
 <h2>Industry Reaction</h2>
 <p>The American Trucking Associations called the rule "a significant step forward for highway safety." The Owner-Operator Independent Drivers Association expressed concerns about speed differential issues on multi-lane highways where passenger vehicles travel faster than 68 MPH.</p>
-<p>Sentry Logistics will be monitoring enforcement guidance as it develops. <a href="/contact">Contact us</a> if you need help auditing your fleet for speed limiter compliance.</p>
+<p>Fleet Sentry will be monitoring enforcement guidance as it develops. <a href="/contact">Contact us</a> if you need help auditing your fleet for speed limiter compliance.</p>
     `,
   },
   {
@@ -97,7 +97,7 @@ export const industryNewsPosts: BlogPost[] = [
 <h2>Penalties for Non-Compliance</h2>
 <p>FMCSA treats Clearinghouse violations as driver qualification file violations. Penalties include civil penalties up to $16,000 per violation, CSA score points in the Driver Fitness BASIC, and potential conditional or unsatisfactory safety rating.</p>
 <h2>How to Update Your Compliance Program</h2>
-<p>Review your pre-employment and annual query procedures. Implement a process for obtaining electronic driver consent. Create a calendar system that tracks when each driver's annual query is due. Sentry Logistics monitors Clearinghouse compliance as part of our Fleet and Enterprise plans. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
+<p>Review your pre-employment and annual query procedures. Implement a process for obtaining electronic driver consent. Create a calendar system that tracks when each driver's annual query is due. Fleet Sentry monitors Clearinghouse compliance as part of our Fleet and Enterprise plans. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
     `,
   },
   {
@@ -130,7 +130,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>Send a written request to the broker via email after the load is delivered. Include the load number, pickup and delivery dates, and a statement requesting the transaction record under 49 CFR Part 371. The broker has 48 hours to respond. If they do not, you can file a complaint with FMCSA through the National Consumer Complaint Database.</p>
 <h2>Broker Pushback: What to Expect</h2>
 <p>Some brokers are pushing back on the rule, claiming it violates their confidentiality agreements with shippers. FMCSA has been clear: the rule supersedes any confidentiality provisions in broker-shipper contracts. Carriers have a federal right to this information. If a broker tells you the information is confidential, cite 49 CFR Part 371 and file a complaint if they continue to refuse.</p>
-<p>Sentry Logistics helps carriers navigate regulatory changes like this one. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
+<p>Fleet Sentry helps carriers navigate regulatory changes like this one. <a href="/contact">Contact us</a> to learn how we can help your fleet take advantage of new carrier protections.</p>
     `,
   },
   {
@@ -161,7 +161,7 @@ export const industryNewsPosts: BlogPost[] = [
 <p>Carriers remain responsible for ensuring ADS systems are properly maintained and functioning. ADS malfunction is not a defense against HOS violations if the carrier failed to maintain the system. Carriers must maintain ADS maintenance records as part of their vehicle maintenance files, and ADS-related crashes are still reportable under DOT accident reporting requirements.</p>
 <h2>What This Means for Your Fleet</h2>
 <p>If you currently operate ADS vehicles, review your HOS logging procedures against the new guidance and update driver training to cover the new inspection protocols. If you are considering ADS technology, verify FMCSA exemption approval status before purchasing. FMCSA is expected to issue formal rulemaking on ADS vehicles within the next 18-24 months.</p>
-<p>Sentry Logistics monitors all FMCSA regulatory developments and will update clients as new rules take effect. <a href="/contact">Contact us</a> to discuss how emerging regulations affect your fleet's compliance strategy.</p>
+<p>Fleet Sentry monitors all FMCSA regulatory developments and will update clients as new rules take effect. <a href="/contact">Contact us</a> to discuss how emerging regulations affect your fleet's compliance strategy.</p>
     `,
   },
 ];
@@ -193,7 +193,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Layer 3: AI-Based Pattern Monitoring</h2>
 <p>AI monitoring tools can scan enormous volumes of ELD and telematics data for patterns a human reviewer might miss across hundreds of trucks — flagging anomalies like edit clustering near regulatory limits or unusual driving-time patterns across a fleet. This is powerful at scale, but AI pattern-matching alone generates a lot of false positives, and it still needs a human to make the final call on what's actually worth acting on.</p>
 
-<h2>Why Sentry Logistics Combines All Three</h2>
+<h2>Why Fleet Sentry Combines All Three</h2>
 <p>Our model layers each piece deliberately: your ELD provides the compliant data record, our monitoring room's review process functions like the human judgment layer that pure AI tools lack, and where clients use camera systems, that footage becomes supporting evidence for DataQ disputes and incident documentation. The combination catches more than any single layer could alone — an ELD without a monitoring team is just a recorder, and an AI tool without human review is just a very fast way to generate alerts nobody reads.</p>
 
 <h2>What This Means If You're Building Your Stack</h2>
@@ -213,8 +213,8 @@ export const blogPosts: BlogPost[] = [
     author: 'Angela Foster',
     authorRole: 'New Entrant Audit Specialist',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20new%20trucking%20company%20paperwork%20and%20operating%20authority%20certificate%20on%20a%20desk%20with%20a%20laptop%20showing%20compliance%20checklist%2C%20clean%20bright%20office%20photography&width=800&height=450&seq=blog26&orientation=landscape',
-    tags: ['New Entrant', 'DOT Audit', 'Sentry Logistics', 'Audit Prep'],
-    metaDescription: 'Learn exactly how Sentry Logistics New Entrant Safety Audit program prepares new carriers for their mandatory 18-month FMCSA safety audit, month by month.',
+    tags: ['New Entrant', 'DOT Audit', 'Fleet Sentry', 'Audit Prep'],
+    metaDescription: 'Learn exactly how Fleet Sentry New Entrant Safety Audit program prepares new carriers for their mandatory 18-month FMCSA safety audit, month by month.',
     content: `
 <h2>The Clock Starts the Day You Get Authority</h2>
 <p>If you're a new motor carrier, FMCSA has already enrolled you in the New Entrant Safety Assurance Program the moment your operating authority was granted. A safety audit within your first 18 months isn't a possibility — it's guaranteed. The only real variable is whether you're ready when it happens.</p>
@@ -248,7 +248,7 @@ export const blogPosts: BlogPost[] = [
     author: 'Marcus Chen',
     authorRole: 'Senior Compliance Analyst',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20stressed%20fleet%20manager%20looking%20at%20a%20laptop%20full%20of%20compliance%20alerts%20and%20red%20warning%20icons%2C%20dim%20office%20lighting%2C%20documentary%20photography&width=800&height=450&seq=blog25&orientation=landscape',
-    tags: ['ELD Monitoring', 'CSA Score', 'Fleet Management', 'Sentry Logistics'],
+    tags: ['ELD Monitoring', 'CSA Score', 'Fleet Management', 'Fleet Sentry'],
     metaDescription: 'Five clear warning signs that your fleet needs active 24/7 ELD monitoring instead of relying on software alone, and what to do about each one.',
     content: `
 <h2>1. You Only Review Logs Once a Week (Or Less)</h2>
@@ -267,7 +267,7 @@ export const blogPosts: BlogPost[] = [
 <p>If reviewing logs, managing DataQ disputes, and preparing for audits is something your dispatcher or office manager squeezes in between other duties, coverage gaps are inevitable — especially nights, weekends, and anytime that person is out.</p>
 
 <h2>What Active Monitoring Looks Like Instead</h2>
-<p>Every one of these five signs has the same underlying fix: a team actively watching your data in real time, every 15-20 minutes, around the clock — not software quietly storing data for someone to eventually notice. That's the entire model behind Sentry Logistics, detailed in our <a href="/blog/inside-247-monitoring-room">24/7 monitoring room breakdown</a>.</p>
+<p>Every one of these five signs has the same underlying fix: a team actively watching your data in real time, every 15-20 minutes, around the clock — not software quietly storing data for someone to eventually notice. That's the entire model behind Fleet Sentry, detailed in our <a href="/blog/inside-247-monitoring-room">24/7 monitoring room breakdown</a>.</p>
 
 <h2>Find Out Where You Stand</h2>
 <p><a href="/safety-check">Run a free safety check</a> to see your current CSA percentiles, or <a href="/contact">talk to our team</a> about a free first week of active monitoring on your fleet.</p>
@@ -317,7 +317,7 @@ export const blogPosts: BlogPost[] = [
 <p>In our combined experience, the deficiencies that most often tank a review are incomplete driver qualification files (a single missing MVR or expired medical certificate), unresolved unassigned driving time that looks like an attempt to hide hours, and a drug testing program that exists on paper but isn't actually being executed on the required schedule.</p>
 
 <h2>How to Prepare Starting Today</h2>
-<p>The best audit preparation isn't a scramble in the weeks before a scheduled review — it's a system that keeps every one of these six factors clean continuously, so there's nothing to scramble for when the notice arrives. That's the entire premise behind Sentry Logistics' ongoing monitoring: daily log review, same-day resolution of flagged issues, and DataQ disputes filed as violations occur rather than batched for later.</p>
+<p>The best audit preparation isn't a scramble in the weeks before a scheduled review — it's a system that keeps every one of these six factors clean continuously, so there's nothing to scramble for when the notice arrives. That's the entire premise behind Fleet Sentry' ongoing monitoring: daily log review, same-day resolution of flagged issues, and DataQ disputes filed as violations occur rather than batched for later.</p>
 <p>If you have an audit scheduled, or simply want to know where your six factors currently stand, <a href="/contact">talk to our audit prep team</a> before the investigator does.</p>
     `,
   },
@@ -331,8 +331,8 @@ export const blogPosts: BlogPost[] = [
     author: 'Jennifer Walsh',
     authorRole: 'Client Success Director',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20compliance%20representative%20on%20a%20phone%20call%20while%20reviewing%20a%20fleet%20dashboard%20on%20a%20computer%20screen%2C%20focused%20professional%20office%20environment%2C%20natural%20lighting&width=800&height=450&seq=blog24&orientation=landscape',
-    tags: ['Dedicated Support', 'Sentry Logistics', 'Our Team'],
-    metaDescription: 'See an hour-by-hour look at what a Sentry Logistics dedicated compliance rep actually does for a real client fleet, from morning log review to end-of-day reporting.',
+    tags: ['Dedicated Support', 'Fleet Sentry', 'Our Team'],
+    metaDescription: 'See an hour-by-hour look at what a Fleet Sentry dedicated compliance rep actually does for a real client fleet, from morning log review to end-of-day reporting.',
     content: `
 <h2>A Title That Deserves an Explanation</h2>
 <p>"Dedicated compliance rep" is one of those phrases that can mean almost anything depending on who's offering it. For some providers, it means your emails get routed to the same name instead of a random queue. For us, it means a person whose actual job is understanding your fleet's specific patterns well enough to notice when something is off before it becomes a violation.</p>
@@ -365,8 +365,8 @@ export const blogPosts: BlogPost[] = [
     author: 'Lisa Park',
     authorRole: 'HOS Monitoring Analyst',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20fleet%20yard%20with%20multiple%20identical%20semi%20trucks%20parked%20side%20by%20side%2C%20shared%20truck%20concept%2C%20overcast%20industrial%20photography&width=800&height=450&seq=blog22&orientation=landscape',
-    tags: ['Unassigned Miles', 'ELD Data', 'HOS Compliance', 'Sentry Logistics'],
-    metaDescription: 'Learn what causes unassigned driving time on ELDs, why it matters for your CSA score, and the exact process Sentry Logistics uses to resolve it same-day.',
+    tags: ['Unassigned Miles', 'ELD Data', 'HOS Compliance', 'Fleet Sentry'],
+    metaDescription: 'Learn what causes unassigned driving time on ELDs, why it matters for your CSA score, and the exact process Fleet Sentry uses to resolve it same-day.',
     content: `
 <h2>What Unassigned Driving Time Is</h2>
 <p>Unassigned driving time occurs when an ELD records vehicle movement without an authenticated driver logged in to account for it. It's the single most common data diagnostic event across the industry, and it happens for mundane reasons far more often than suspicious ones: a yard move without logging in, a driver forgetting to authenticate at shift start, or a vehicle moved by maintenance staff.</p>
@@ -386,7 +386,7 @@ export const blogPosts: BlogPost[] = [
 <p>A single unassigned segment resolved the same day looks exactly like what it usually is: a minor oversight. Thirty unassigned segments accumulated over a month and resolved all at once in a panic right before an inspection looks like exactly what an auditor is trained to suspect. The resolution itself is the same amount of work either way — the only difference is whether it happens proactively or defensively.</p>
 
 <h2>Part of Every Plan</h2>
-<p>Unassigned miles resolution isn't a premium add-on — it's part of the standard monitoring every Sentry Logistics client gets, <a href="/pricing">regardless of fleet size</a>. If your fleet has a backlog of unclaimed driving time sitting in your ELD portal right now, <a href="/contact">talk to our team</a> about getting it cleared before your next inspection.</p>
+<p>Unassigned miles resolution isn't a premium add-on — it's part of the standard monitoring every Fleet Sentry client gets, <a href="/pricing">regardless of fleet size</a>. If your fleet has a backlog of unclaimed driving time sitting in your ELD portal right now, <a href="/contact">talk to our team</a> about getting it cleared before your next inspection.</p>
     `,
   },
   {
@@ -428,7 +428,7 @@ export const blogPosts: BlogPost[] = [
 <h3>3. Review Every Manual Edit Before It's Finalized</h3>
 <p>A second set of eyes on every edited log, before it becomes part of the permanent record, catches a pattern while it's still one or two instances instead of thirty.</p>
 
-<h2>How Sentry Logistics Prevents This</h2>
+<h2>How Fleet Sentry Prevents This</h2>
 <p>Shrink and slide prevention is one of the core things our monitoring room watches for during every 15-20 minute check cycle — flagging drivers approaching their limits before an edit becomes necessary, and reviewing every manual correction before it's final. This is proactive by design: we would rather a route get adjusted today than defend an edit pattern to an auditor in six months.</p>
 <p>If you're not sure whether this pattern already exists in your fleet's history, <a href="/safety-check">run a free safety check</a>, or <a href="/contact">talk to our team</a> about getting ahead of it before an inspector does.</p>
     `,
@@ -443,7 +443,7 @@ export const blogPosts: BlogPost[] = [
     author: 'Sarah Mitchell',
     authorRole: 'Former DOT Investigator',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20fleet%20owner%20reviewing%20paperwork%20alone%20late%20at%20night%20in%20a%20small%20office%2C%20contrasted%20with%20a%20bright%20professional%20team%20working%20together%2C%20conceptual%20split%20composition&width=800&height=450&seq=blog20&orientation=landscape',
-    tags: ['Outsourcing', 'Compliance Strategy', 'Sentry Logistics'],
+    tags: ['Outsourcing', 'Compliance Strategy', 'Fleet Sentry'],
     metaDescription: 'Learn why a growing number of carriers are replacing in-house compliance staff with outsourced 24/7 ELD monitoring, and what the real cost comparison looks like.',
     content: `
 <h2>The In-House Model Has a Coverage Problem</h2>
@@ -453,7 +453,7 @@ export const blogPosts: BlogPost[] = [
 <p>A qualified compliance coordinator typically commands a salary well into the $55,000-$75,000 range before benefits, payroll tax, and software licensing are factored in — and that's for coverage during business hours only, with no backup when they're out sick or on vacation. For a 10-truck fleet, that's roughly $500-$650 per truck per month in overhead, for a fraction of the monitoring coverage a 24/7 team provides.</p>
 
 <h2>What Outsourcing Actually Replaces</h2>
-<p>Switching to Sentry Logistics doesn't mean losing the function — it means getting more of it, covered around the clock, for less than half the cost of a single in-house hire at most fleet sizes. Our <a href="/pricing">per-truck pricing</a> starts at $150/truck for small fleets and drops with volume, and every tier includes the same 24/7 monitoring, DataQ dispute management, and dedicated compliance rep that a full internal department would need multiple people to replicate.</p>
+<p>Switching to Fleet Sentry doesn't mean losing the function — it means getting more of it, covered around the clock, for less than half the cost of a single in-house hire at most fleet sizes. Our <a href="/pricing">per-truck pricing</a> starts at $150/truck for small fleets and drops with volume, and every tier includes the same 24/7 monitoring, DataQ dispute management, and dedicated compliance rep that a full internal department would need multiple people to replicate.</p>
 
 <h2>What Carriers Tell Us They Don't Miss</h2>
 <ul>
@@ -480,8 +480,8 @@ export const blogPosts: BlogPost[] = [
     author: 'Angela Foster',
     authorRole: 'New Entrant Audit Specialist',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20new%20trucking%20company%20owner%20standing%20proudly%20in%20front%20of%20their%20first%20semi%20truck%2C%20optimistic%20bright%20morning%20light%2C%20professional%20portrait%20photography&width=800&height=450&seq=blog21&orientation=landscape',
-    tags: ['New Entrant', 'DOT Audit', 'Case Study', 'Sentry Logistics'],
-    metaDescription: 'See how Sentry Logistics helped a new motor carrier prepare for and pass their mandatory New Entrant Safety Audit with zero deficiencies.',
+    tags: ['New Entrant', 'DOT Audit', 'Case Study', 'Fleet Sentry'],
+    metaDescription: 'See how Fleet Sentry helped a new motor carrier prepare for and pass their mandatory New Entrant Safety Audit with zero deficiencies.',
     content: `
 <h2>Every New Carrier Faces This Deadline</h2>
 <p>Any carrier granted new operating authority is automatically enrolled in FMCSA's New Entrant Safety Assurance Program and must pass a safety audit within the first 18 months. Unlike a routine compliance review, this audit is practically guaranteed — it's not a matter of if, only when. Carriers that fail risk having their operating authority revoked entirely.</p>
@@ -507,18 +507,18 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'meet-the-team-watching-your-fleet',
     title: 'Meet the Team Watching Your Fleet While You Sleep',
-    excerpt: 'Behind every Sentry Logistics account is a real team of named specialists, not an anonymous call center. Here is who actually works on your fleet.',
+    excerpt: 'Behind every Fleet Sentry account is a real team of named specialists, not an anonymous call center. Here is who actually works on your fleet.',
     category: 'Case Studies',
     readTime: '4 min read',
     publishedAt: '2027-02-05',
     author: 'Tyler Brooks',
     authorRole: '24/7 Driver Support Lead',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20diverse%20team%20of%20logistics%20compliance%20professionals%20in%20a%20modern%20office%20reviewing%20data%20on%20screens%2C%20warm%20collaborative%20atmosphere%2C%20professional%20corporate%20photography&width=800&height=450&seq=blog18&orientation=landscape',
-    tags: ['Our Team', 'Sentry Logistics', 'Customer Support'],
-    metaDescription: 'Meet the specialists behind Sentry Logistics 24/7 ELD monitoring: who handles your HOS monitoring, DataQ disputes, new entrant audits, and driver support.',
+    tags: ['Our Team', 'Fleet Sentry', 'Customer Support'],
+    metaDescription: 'Meet the specialists behind Fleet Sentry 24/7 ELD monitoring: who handles your HOS monitoring, DataQ disputes, new entrant audits, and driver support.',
     content: `
 <h2>Not an Anonymous Call Center</h2>
-<p>One of the most common questions we get from carriers switching from a generic ELD provider is some version of: "who actually looks at our data?" With most platforms, the honest answer is nobody — or whoever picks up a support ticket that day. At Sentry Logistics, your fleet is assigned to specific people who know your routes and drivers by name.</p>
+<p>One of the most common questions we get from carriers switching from a generic ELD provider is some version of: "who actually looks at our data?" With most platforms, the honest answer is nobody — or whoever picks up a support ticket that day. At Fleet Sentry, your fleet is assigned to specific people who know your routes and drivers by name.</p>
 
 <h2>Who's On Your Account</h2>
 <h3>Your Dedicated Compliance Rep</h3>
@@ -584,7 +584,7 @@ export const blogPosts: BlogPost[] = [
 <h2>What Actually Causes These in Practice</h2>
 <p>In our monitoring data, the overwhelming majority of malfunction and diagnostic events trace back to a short list of root causes: a loose or damaged ECM connector, a device running outdated firmware, a weak GPS signal in older trucks with obstructed antennas, and — by far the most common — unidentified driving time from a shared truck where no driver was logged in when the vehicle moved.</p>
 
-<h2>How Sentry Logistics Handles This</h2>
+<h2>How Fleet Sentry Handles This</h2>
 <p>This is exactly the kind of issue our 24/7 monitoring room exists to catch early. Unidentified driving records are claimed and resolved the same day they appear rather than accumulating into an unresolved pile that looks suspicious to an auditor. When a genuine hardware malfunction occurs, our team coordinates the repair or replacement and manages the required paper-log fallback so your drivers aren't left guessing about what FMCSA expects during the gap.</p>
 <p>If your fleet is sitting on unresolved diagnostic codes right now, <a href="/contact">talk to our team</a> about getting them cleared before they show up on your next roadside inspection.</p>
     `,
@@ -592,18 +592,18 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'volume-pricing-explained-5-to-100-trucks',
     title: 'How Our Volume Pricing Works: From 5 Trucks to 100',
-    excerpt: 'Sentry Logistics prices by fleet size, not by feature tier — every fleet gets the exact same full-service program. Here is how the rate actually drops as you grow.',
+    excerpt: 'Fleet Sentry prices by fleet size, not by feature tier — every fleet gets the exact same full-service program. Here is how the rate actually drops as you grow.',
     category: 'Cost Analysis',
     readTime: '4 min read',
     publishedAt: '2027-01-15',
     author: 'Jennifer Walsh',
     authorRole: 'Client Success Director',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20growing%20fleet%20of%20semi%20trucks%20lined%20up%20in%20a%20logistics%20yard%20from%20small%20to%20large%2C%20aerial%20view%2C%20clean%20bright%20daylight%2C%20professional%20photography&width=800&height=450&seq=blog15&orientation=landscape',
-    tags: ['Pricing', 'Fleet Growth', 'Sentry Logistics'],
-    metaDescription: 'Understand exactly how Sentry Logistics volume pricing works across fleet sizes from 1 to 100 trucks, and why every tier gets the same full-service program.',
+    tags: ['Pricing', 'Fleet Growth', 'Fleet Sentry'],
+    metaDescription: 'Understand exactly how Fleet Sentry volume pricing works across fleet sizes from 1 to 100 trucks, and why every tier gets the same full-service program.',
     content: `
 <h2>One Program, Five Rates</h2>
-<p>A lot of compliance services price by feature — pay more, unlock more monitoring, more support, more reporting. We don't do that. Every Sentry Logistics client gets the exact same 24/7 monitoring, logbook scrubbing, DataQ support, and dedicated compliance rep regardless of fleet size. The only thing that changes as your fleet grows is your <a href="/pricing">rate per truck</a>:</p>
+<p>A lot of compliance services price by feature — pay more, unlock more monitoring, more support, more reporting. We don't do that. Every Fleet Sentry client gets the exact same 24/7 monitoring, logbook scrubbing, DataQ support, and dedicated compliance rep regardless of fleet size. The only thing that changes as your fleet grows is your <a href="/pricing">rate per truck</a>:</p>
 <ul>
 <li><strong>1-5 trucks:</strong> $150/truck/month</li>
 <li><strong>6-15 trucks:</strong> $140/truck/month</li>
@@ -637,7 +637,7 @@ export const blogPosts: BlogPost[] = [
     author: 'Marcus Chen',
     authorRole: 'Senior Compliance Analyst',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20calculator%20and%20financial%20documents%20next%20to%20a%20small%20toy%20semi%20truck%20model%20on%20a%20desk%2C%20clean%20minimal%20photography%2C%20soft%20natural%20light&width=800&height=450&seq=blog14&orientation=landscape',
-    tags: ['Cost Analysis', 'HOS Violations', 'Pricing', 'Sentry Logistics'],
+    tags: ['Cost Analysis', 'HOS Violations', 'Pricing', 'Fleet Sentry'],
     metaDescription: 'See the real cost breakdown of a single HOS violation versus the cost of 24/7 ELD monitoring, and why most carriers underestimate what non-compliance actually costs.',
     content: `
 <h2>What a Single Violation Actually Costs</h2>
@@ -652,7 +652,7 @@ export const blogPosts: BlogPost[] = [
 <p>Add it up across even one serious violation, and the real cost is almost never less than several thousand dollars once insurance and lost freight are factored in — and that's before it happens twice.</p>
 
 <h2>What 24/7 Monitoring Actually Costs</h2>
-<p>Sentry Logistics' <a href="/pricing">smallest tier</a> runs $150 per truck, per month, for a fleet of 1-5 trucks — and the rate drops as your fleet grows, down to $90/truck for fleets of 51-100. That single monthly rate includes 24/7 driver monitoring, daily logbook scrubbing, DataQ dispute support, shrink-and-slide prevention, and a dedicated compliance rep. There's no setup fee and no long-term contract.</p>
+<p>Fleet Sentry' <a href="/pricing">smallest tier</a> runs $150 per truck, per month, for a fleet of 1-5 trucks — and the rate drops as your fleet grows, down to $90/truck for fleets of 51-100. That single monthly rate includes 24/7 driver monitoring, daily logbook scrubbing, DataQ dispute support, shrink-and-slide prevention, and a dedicated compliance rep. There's no setup fee and no long-term contract.</p>
 <p>Run the comparison honestly: one avoided violation a year already pays for the service multiple times over. Most fleets we work with avoid several.</p>
 
 <h2>The Math Carriers Usually Miss</h2>
@@ -703,7 +703,7 @@ export const blogPosts: BlogPost[] = [
 <p>In our own monitoring data across hundreds of trucks, the overwhelming majority of HOS violations fall into just three patterns: driving past the 14-hour window because dispatch didn't account for loading delays, missing the 30-minute break because a driver assumed a fuel stop counted automatically, and falsified edits where a driver manually adjusts a log to "make the hours work" rather than stopping on time.</p>
 
 <h2>How Real-Time Monitoring Prevents These</h2>
-<p>Every one of these patterns is preventable with the right visibility. Sentry Logistics' monitoring room tracks every driver's clock exposure continuously, flagging anyone within two hours of a limit so dispatch and the driver both know before it becomes a problem rather than after. This is the exact mechanism described in our <a href="/blog/inside-247-monitoring-room">24/7 monitoring room breakdown</a>.</p>
+<p>Every one of these patterns is preventable with the right visibility. Fleet Sentry' monitoring room tracks every driver's clock exposure continuously, flagging anyone within two hours of a limit so dispatch and the driver both know before it becomes a problem rather than after. This is the exact mechanism described in our <a href="/blog/inside-247-monitoring-room">24/7 monitoring room breakdown</a>.</p>
 
 <h2>Where to Go From Here</h2>
 <p>If you want to see where your fleet currently stands against these rules, <a href="/safety-check">run a free safety score check</a>. If you're ready for a team that actively prevents these violations instead of just logging them after the fact, <a href="/contact">get in touch</a> about a free first week.</p>
@@ -711,7 +711,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'first-week-free-trial-what-to-expect',
-    title: 'What Happens in Your First Week on the Sentry Logistics Free Trial',
+    title: 'What Happens in Your First Week on the Fleet Sentry Free Trial',
     excerpt: 'Our free trial is not a watered-down demo. Here is exactly what our team does to your fleet data in the first seven days, day by day.',
     category: 'Case Studies',
     readTime: '5 min read',
@@ -719,11 +719,11 @@ export const blogPosts: BlogPost[] = [
     author: 'Jennifer Walsh',
     authorRole: 'Client Success Director',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20fleet%20manager%20shaking%20hands%20with%20a%20logistics%20consultant%20in%20front%20of%20parked%20semi%20trucks%2C%20optimistic%20bright%20daylight%2C%20professional%20business%20photography&width=800&height=450&seq=blog13&orientation=landscape',
-    tags: ['Free Trial', 'Onboarding', 'Sentry Logistics'],
-    metaDescription: 'See exactly what Sentry Logistics does during your first week free trial, day by day, from the initial log audit through your first violation prevented.',
+    tags: ['Free Trial', 'Onboarding', 'Fleet Sentry'],
+    metaDescription: 'See exactly what Fleet Sentry does during your first week free trial, day by day, from the initial log audit through your first violation prevented.',
     content: `
 <h2>It's a Real Week of Service, Not a Demo</h2>
-<p>A lot of "free trials" in this industry mean a locked-down demo account with sample data. Ours doesn't work that way. When you start a free week with Sentry Logistics, our monitoring room is watching your actual fleet, your actual drivers, and your actual logs — the exact same service every paying client gets, just without a bill at the end of it.</p>
+<p>A lot of "free trials" in this industry mean a locked-down demo account with sample data. Ours doesn't work that way. When you start a free week with Fleet Sentry, our monitoring room is watching your actual fleet, your actual drivers, and your actual logs — the exact same service every paying client gets, just without a bill at the end of it.</p>
 
 <h2>Day 1: The Baseline Audit</h2>
 <p>Before we change anything, we pull your recent log history and current CSA percentile across all seven BASICs. This tells us where your real risk sits today, not where you assume it sits. Most fleets are surprised by at least one category.</p>
@@ -745,15 +745,15 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'seamless-eld-platform-switch-process',
     title: 'Switching ELD Platforms Without Downtime: Our Seamless Transition Process',
-    excerpt: 'Fleet owners put off switching ELD providers for years because they are afraid of a messy transition. Here is exactly how Sentry Logistics moves your fleet over with zero compliance gaps.',
+    excerpt: 'Fleet owners put off switching ELD providers for years because they are afraid of a messy transition. Here is exactly how Fleet Sentry moves your fleet over with zero compliance gaps.',
     category: 'Case Studies',
     readTime: '5 min read',
     publishedAt: '2026-12-26',
     author: 'David Rodriguez',
     authorRole: 'ELD Integration Lead',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20technician%20installing%20an%20ELD%20device%20into%20a%20semi%20truck%20dashboard%2C%20close-up%20hands-on%20work%2C%20clean%20professional%20lighting%2C%20automotive%20technology%20photography&width=800&height=450&seq=blog12&orientation=landscape',
-    tags: ['ELD Technology', 'Platform Migration', 'Sentry Logistics'],
-    metaDescription: 'See the exact step-by-step process Sentry Logistics uses to move a fleet from one ELD platform to another without losing log history or creating compliance gaps.',
+    tags: ['ELD Technology', 'Platform Migration', 'Fleet Sentry'],
+    metaDescription: 'See the exact step-by-step process Fleet Sentry uses to move a fleet from one ELD platform to another without losing log history or creating compliance gaps.',
     content: `
 <h2>Why Carriers Delay a Switch They Know They Need</h2>
 <p>We talk to fleet owners every week who know their current ELD platform is failing them — constant disconnections, unresponsive support, or a provider that simply doesn't monitor anything beyond storing data — but who put off switching because they're worried about the transition itself. The fear is reasonable: a bad migration can mean lost log history, a gap in HOS records, or drivers confused mid-shift about which device to use.</p>
@@ -767,7 +767,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Step 3: The Cutover Window</h3>
 <p>We schedule the actual switch during a low-activity window, typically overnight or over a weekend, so no driver is mid-shift when it happens. Historical log data from the prior platform is preserved and exported — FMCSA requires you retain the prior 6 months of records regardless of platform, and we make sure that archive is accessible.</p>
 <h3>Step 4: 24/7 Monitoring From Minute One</h3>
-<p>Our monitoring room starts watching your fleet the moment the new devices go live — the exact same 15-20 minute check cycle every other Sentry Logistics client gets, starting on day one, not after a settling-in period.</p>
+<p>Our monitoring room starts watching your fleet the moment the new devices go live — the exact same 15-20 minute check cycle every other Fleet Sentry client gets, starting on day one, not after a settling-in period.</p>
 
 <h2>What Drivers Actually Experience</h2>
 <p>From the driver's seat, the transition usually means a short device swap and a five-minute walkthrough of any UI differences — nothing close to the disruption most carriers fear. We handle driver training directly so your dispatch team isn't stuck fielding questions about a system they didn't choose.</p>
@@ -787,12 +787,12 @@ export const blogPosts: BlogPost[] = [
     author: 'Robert Kim',
     authorRole: 'DataQ Dispute Specialist',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20compliance%20specialist%20reviewing%20trucking%20violation%20paperwork%20and%20filing%20a%20dispute%20on%20a%20laptop%2C%20clean%20office%2C%20focused%20expression%2C%20documentary%20photography&width=800&height=450&seq=blog11&orientation=landscape',
-    tags: ['DataQ', 'CSA Score', 'Disputes', 'Sentry Logistics'],
-    metaDescription: 'Learn how Sentry Logistics built a 78% DataQ dispute success rate, what makes a violation disputable, and why most carriers leave bad data on their CSA record.',
+    tags: ['DataQ', 'CSA Score', 'Disputes', 'Fleet Sentry'],
+    metaDescription: 'Learn how Fleet Sentry built a 78% DataQ dispute success rate, what makes a violation disputable, and why most carriers leave bad data on their CSA record.',
     content: `
 <h2>Most Violations on Your Record Are Never Challenged</h2>
 <p>FMCSA's DataQ system exists specifically so carriers can challenge inaccurate or unjust roadside violations. Despite that, the overwhelming majority of violations on a typical carrier's record are never disputed at all — not because they're all accurate, but because most fleets don't have the time, the documentation habits, or the FMCSA-specific knowledge to build a winning case.</p>
-<p>Sentry Logistics built our DataQ process around one goal: find every violation that is actually disputable and submit a request that FMCSA's reviewers can approve quickly, because the evidence is already organized the way they need to see it.</p>
+<p>Fleet Sentry built our DataQ process around one goal: find every violation that is actually disputable and submit a request that FMCSA's reviewers can approve quickly, because the evidence is already organized the way they need to see it.</p>
 
 <h2>What Actually Makes a Violation Disputable</h2>
 <p>Not every violation can be removed, and we tell clients that honestly — a dispute built on wishful thinking just wastes everyone's time. The violations with a real chance generally fall into a few categories:</p>
@@ -811,12 +811,12 @@ export const blogPosts: BlogPost[] = [
 <p>Every violation removed through DataQ comes out of your CSA calculation entirely — not just this quarter's number, but the rolling 24-month window it was weighted into. For a fleet near an intervention threshold, even one or two successful disputes can be the difference between staying under FMCSA's radar and triggering a compliance review.</p>
 
 <h2>This Is Included, Not an Upsell</h2>
-<p>DataQ dispute management is part of every Sentry Logistics plan, from our <a href="/pricing">1-5 truck tier</a> up through our largest fleets — it is not a paid add-on we hold back for enterprise clients. If you have violations on your record you've never looked at twice, <a href="/contact">send us your DOT number</a> and we'll tell you honestly which ones are worth disputing.</p>
+<p>DataQ dispute management is part of every Fleet Sentry plan, from our <a href="/pricing">1-5 truck tier</a> up through our largest fleets — it is not a paid add-on we hold back for enterprise clients. If you have violations on your record you've never looked at twice, <a href="/contact">send us your DOT number</a> and we'll tell you honestly which ones are worth disputing.</p>
     `,
   },
   {
     slug: '12-truck-fleet-csa-score-case-study',
-    title: 'How One 12-Truck Fleet Cut Its CSA Score by 61% in 90 Days With Sentry Logistics',
+    title: 'How One 12-Truck Fleet Cut Its CSA Score by 61% in 90 Days With Fleet Sentry',
     excerpt: 'A regional reefer carrier came to us with an HOS Compliance BASIC above the 80th percentile. Here is exactly what we changed, and what their score looks like 90 days later.',
     category: 'Case Studies',
     readTime: '6 min read',
@@ -824,15 +824,15 @@ export const blogPosts: BlogPost[] = [
     author: 'Jennifer Walsh',
     authorRole: 'Client Success Director',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20small%20regional%20trucking%20fleet%20yard%20with%20refrigerated%20trailers%20at%20sunrise%2C%20clean%20modern%20logistics%20photography%2C%20warm%20orange%20and%20blue%20tones&width=800&height=450&seq=blog10&orientation=landscape',
-    tags: ['Case Study', 'CSA Score', 'HOS Compliance', 'Sentry Logistics'],
-    metaDescription: 'See the exact 90-day plan Sentry Logistics used to take a 12-truck reefer fleet from an 80th-percentile HOS Compliance score down to the 31st percentile.',
+    tags: ['Case Study', 'CSA Score', 'HOS Compliance', 'Fleet Sentry'],
+    metaDescription: 'See the exact 90-day plan Fleet Sentry used to take a 12-truck reefer fleet from an 80th-percentile HOS Compliance score down to the 31st percentile.',
     content: `
 <h2>The Starting Point</h2>
 <p>In early 2026, a 12-truck regional reefer carrier came to us through our <a href="/safety-check">free Safety Score Checker</a> after a driver was placed out of service during a roadside inspection. Their HOS Compliance BASIC sat at the 81st percentile — well above FMCSA's 65th-percentile intervention threshold — and they had three open DataQ disputes going nowhere.</p>
 <p>Their in-house process was a shared spreadsheet, a part-time safety coordinator, and a reactive habit of only checking logs after a violation already happened. This is one of the most common patterns we see in fleets under 25 trucks: not a lack of effort, just a lack of coverage.</p>
 
 <h2>Week 1: The Free Trial Audit</h2>
-<p>Every Sentry Logistics engagement starts with a full first-week trial, free of charge. During that week we don't just monitor — we map. We pulled 90 days of their log history and found three repeating root causes:</p>
+<p>Every Fleet Sentry engagement starts with a full first-week trial, free of charge. During that week we don't just monitor — we map. We pulled 90 days of their log history and found three repeating root causes:</p>
 <ul>
 <li>Drivers manually editing drive time after missed 30-minute breaks, creating a falsification pattern</li>
 <li>Unassigned driving time from a shared truck between two drivers, left unresolved for weeks at a time</li>
@@ -847,29 +847,29 @@ export const blogPosts: BlogPost[] = [
 <p>CSA scores update on a rolling basis, so improvement is never instant — but by day 90, the carrier's HOS Compliance percentile had dropped from the 81st to the 31st percentile, a 61% relative reduction, and well clear of the intervention threshold. No new HOS violations were recorded in that window, and zero logs required post-hoc editing because corrections were happening same-day instead of same-month.</p>
 
 <h2>What Changed for the Owner</h2>
-<p>The owner's own words to their Sentry Logistics rep at the 90-day review: "I used to open the SMS portal and brace myself. Now I don't open it at all, because you already told me what's in it." Insurance renewal conversations also changed — a clean HOS BASIC is one of the first things underwriters check, and it directly affected the fleet's premium at renewal.</p>
+<p>The owner's own words to their Fleet Sentry rep at the 90-day review: "I used to open the SMS portal and brace myself. Now I don't open it at all, because you already told me what's in it." Insurance renewal conversations also changed — a clean HOS BASIC is one of the first things underwriters check, and it directly affected the fleet's premium at renewal.</p>
 
 <h2>Could This Work for Your Fleet?</h2>
-<p>This carrier was on our <a href="/pricing">1–5 truck tier</a> at the time, paying the same per-truck rate every small fleet pays — no special enterprise contract, no custom build. The process that moved their score is the same process every Sentry Logistics client gets from day one.</p>
+<p>This carrier was on our <a href="/pricing">1–5 truck tier</a> at the time, paying the same per-truck rate every small fleet pays — no special enterprise contract, no custom build. The process that moved their score is the same process every Fleet Sentry client gets from day one.</p>
 <p><a href="/safety-check">Run your own free safety check</a> to see where your fleet's BASICs stand today, or <a href="/contact">talk to our team</a> about what a 90-day plan would look like for you.</p>
     `,
   },
   {
     slug: 'inside-247-monitoring-room',
-    title: "Inside Sentry Logistics' 24/7 Monitoring Room: How We Catch Violations Every 15 Minutes",
-    excerpt: 'Most ELD software just logs data. Sentry Logistics has a live team watching that data around the clock. Here is exactly how our 24/7 monitoring room works.',
+    title: "Inside Fleet Sentry' 24/7 Monitoring Room: How We Catch Violations Every 15 Minutes",
+    excerpt: 'Most ELD software just logs data. Fleet Sentry has a live team watching that data around the clock. Here is exactly how our 24/7 monitoring room works.',
     category: 'Case Studies',
     readTime: '5 min read',
     publishedAt: '2026-12-18',
     author: 'Tyler Brooks',
     authorRole: '24/7 Driver Support Lead',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20night%20shift%20logistics%20monitoring%20center%20with%20multiple%20screens%20showing%20truck%20locations%20and%20compliance%20data%2C%20dark%20moody%20control%20room%20lighting%20with%20orange%20accent%20glow%2C%20professional%20photography&width=800&height=450&seq=blog9&orientation=landscape',
-    tags: ['ELD Safety', '24/7 Monitoring', 'Sentry Logistics', 'HOS'],
-    metaDescription: 'See how Sentry Logistics 24/7 monitoring room checks every truck every 15-20 minutes to catch ELD disconnections, HOS risk, and shrink-and-slide before they become violations.',
+    tags: ['ELD Safety', '24/7 Monitoring', 'Fleet Sentry', 'HOS'],
+    metaDescription: 'See how Fleet Sentry 24/7 monitoring room checks every truck every 15-20 minutes to catch ELD disconnections, HOS risk, and shrink-and-slide before they become violations.',
     content: `
 <h2>Software Logs Data. We Watch It.</h2>
 <p>Almost every ELD on the market does the same basic job: it records duty status, drive time, and location, then stores it for you to review later. The problem is that "later" is exactly when violations turn into fines. By the time a fleet manager opens a report on Monday morning, a driver may have been running on an expired 14-hour window since Thursday.</p>
-<p>That gap between "the data exists" and "someone noticed the data" is where almost every preventable violation lives. It is also the entire reason Sentry Logistics exists. We don't just give you a dashboard — we staff a live monitoring room that checks every connected truck every 15 to 20 minutes, every hour of every day.</p>
+<p>That gap between "the data exists" and "someone noticed the data" is where almost every preventable violation lives. It is also the entire reason Fleet Sentry exists. We don't just give you a dashboard — we staff a live monitoring room that checks every connected truck every 15 to 20 minutes, every hour of every day.</p>
 
 <h2>What Actually Happens Every 15-20 Minutes</h2>
 <p>When one of our analysts pulls up your fleet, they are looking for the same handful of early-warning signs every single cycle:</p>
@@ -890,7 +890,7 @@ export const blogPosts: BlogPost[] = [
 <p>If you want to see what this looks like with your own fleet's data, the <a href="/pricing">first week is a free trial</a> — no card, no commitment, just our monitoring room watching your trucks for seven days so you can see the difference yourself.</p>
 
 <h2>The Bottom Line</h2>
-<p>ELD compliance software tells you what happened. Sentry Logistics' 24/7 monitoring room stops what is about to happen. That difference is worth more than any feature list — it is the difference between a clean CSA score and a DOT letter in your mailbox.</p>
+<p>ELD compliance software tells you what happened. Fleet Sentry' 24/7 monitoring room stops what is about to happen. That difference is worth more than any feature list — it is the difference between a clean CSA score and a DOT letter in your mailbox.</p>
 <p><a href="/contact">Talk to our team</a> about what a week of live monitoring would catch on your fleet.</p>
     `,
   },
@@ -940,7 +940,7 @@ export const blogPosts: BlogPost[] = [
 <li>Inaccurate violations challenged through DataQ as they occur, not left to accumulate</li>
 </ul>
 
-<h2>How Sentry Logistics Builds This System</h2>
+<h2>How Fleet Sentry Builds This System</h2>
 <p>This is the entire model behind our <a href="/blog/inside-247-monitoring-room">24/7 monitoring room</a>: a live team checking every connected truck every 15-20 minutes, resolving issues the same day they appear instead of batching cleanup for later. It's included at every fleet size, from our <a href="/pricing">1-5 truck tier</a> up through our largest clients, because audit-readiness isn't a feature you should have to pay more to unlock.</p>
 
 <h2>Where to Start</h2>
@@ -992,21 +992,21 @@ export const blogPosts: BlogPost[] = [
 <h2>How to Check Your CSA Score</h2>
 <p>You can view your CSA score through the FMCSA SMS portal, but the interface is notoriously difficult to navigate. Many fleet owners do not realize their score has crossed the alert threshold until they are already being targeted by DOT.</p>
 
-<p>Sentry Logistics offers a free <a href="/safety-check">Safety Score Checker</a> that pulls your public FMCSA data and presents it in a clear, actionable format — including your estimated audit cost exposure.</p>
+<p>Fleet Sentry offers a free <a href="/safety-check">Safety Score Checker</a> that pulls your public FMCSA data and presents it in a clear, actionable format — including your estimated audit cost exposure.</p>
 
 <h2>How to Improve Your CSA Score</h2>
 
 <h3>1. Dispute Incorrect Violations Through DataQ</h3>
-<p>Not every violation on your record is accurate. FMCSA allows carriers to challenge incorrect violations through the DataQ system. Sentry Logistics handles DataQ disputes as part of our standard service — we have a 78% success rate on getting erroneous violations removed.</p>
+<p>Not every violation on your record is accurate. FMCSA allows carriers to challenge incorrect violations through the DataQ system. Fleet Sentry handles DataQ disputes as part of our standard service — we have a 78% success rate on getting erroneous violations removed.</p>
 
 <h3>2. Fix Root Causes, Not Just Symptoms</h3>
-<p>If your drivers are getting HOS violations, the problem is usually not the drivers — it is your ELD setup, dispatch scheduling, or lack of real-time monitoring. Sentry Logistics identifies the root cause and fixes it at the system level.</p>
+<p>If your drivers are getting HOS violations, the problem is usually not the drivers — it is your ELD setup, dispatch scheduling, or lack of real-time monitoring. Fleet Sentry identifies the root cause and fixes it at the system level.</p>
 
 <h3>3. Monitor in Real Time</h3>
 <p>Waiting for your next inspection to find out you have a problem is too late. Real-time HOS monitoring catches violations before they happen. Our Fleet and Enterprise clients get a live compliance dashboard that shows exactly what is happening across every truck and driver.</p>
 
 <h2>The Bottom Line</h2>
-<p>Your CSA score is the single most important number in your compliance life. A high score means more inspections, higher insurance premiums, lost contracts, and eventually a compliance audit that can cost $14,000 or more in fines. The good news: CSA scores are fixable. Most of our clients see measurable improvement within 90 days of starting with Sentry Logistics.</p>
+<p>Your CSA score is the single most important number in your compliance life. A high score means more inspections, higher insurance premiums, lost contracts, and eventually a compliance audit that can cost $14,000 or more in fines. The good news: CSA scores are fixable. Most of our clients see measurable improvement within 90 days of starting with Fleet Sentry.</p>
 
 <p><a href="/contact">Talk to a compliance specialist</a> about your current CSA score and what it would take to get it under control.</p>
     `,
@@ -1091,7 +1091,7 @@ export const blogPosts: BlogPost[] = [
 <p>This is the #1 failure category. Ensure every driver has a complete, up-to-date file. Missing medical certificates and expired MVRs are the most common violations.</p>
 
 <h3>Step 3: Scrub Your HOS Records</h3>
-<p>Review the last 6 months of ELD data for violations. Address unassigned driving time, which is a red flag for investigators. Sentry Logistics's daily logbook scrubbing catches these issues before they become audit problems.</p>
+<p>Review the last 6 months of ELD data for violations. Address unassigned driving time, which is a red flag for investigators. Fleet Sentry's daily logbook scrubbing catches these issues before they become audit problems.</p>
 
 <h3>Step 4: Organize Maintenance Records</h3>
 <p>Ensure every vehicle has current inspection documentation and that all DVIRs are complete and signed.</p>
@@ -1110,8 +1110,8 @@ export const blogPosts: BlogPost[] = [
 
 <p>The average cost of a failed audit — including fines, legal fees, and operational disruption — is $14,200 for a small fleet and can exceed $50,000 for larger operations.</p>
 
-<h2>How Sentry Logistics Helps</h2>
-<p>Sentry Logistics's audit preparation service includes a full pre-audit review of your files, a gap analysis, and a remediation plan. We have helped over 200 carriers pass their DOT audits with Satisfactory ratings. <a href="/contact">Contact us</a> to schedule your pre-audit review.</p>
+<h2>How Fleet Sentry Helps</h2>
+<p>Fleet Sentry's audit preparation service includes a full pre-audit review of your files, a gap analysis, and a remediation plan. We have helped over 200 carriers pass their DOT audits with Satisfactory ratings. <a href="/contact">Contact us</a> to schedule your pre-audit review.</p>
     `,
   },
   {
@@ -1175,7 +1175,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Total cost: $34,276</strong></li>
 </ul>
 
-<h3>Scenario B: Sentry Logistics Compliance Monitoring</h3>
+<h3>Scenario B: Fleet Sentry Compliance Monitoring</h3>
 <ul>
 <li>10 trucks at $80/truck/month = $9,600/year</li>
 <li>Daily logbook scrubbing catches violations before they happen</li>
@@ -1187,7 +1187,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Net savings: $24,676 per year.</strong> And that does not include the value of avoiding a DOT audit, maintaining shipper relationships, and sleeping better at night.</p>
 
 <h2>Why Real-Time Monitoring Works</h2>
-<p>The key to preventing HOS violations is catching them before they happen — not after the inspection. Sentry Logistics's real-time monitoring system:</p>
+<p>The key to preventing HOS violations is catching them before they happen — not after the inspection. Fleet Sentry's real-time monitoring system:</p>
 
 <ul>
 <li>Alerts dispatch when a driver is approaching their 11-hour driving limit</li>
@@ -1199,13 +1199,13 @@ export const blogPosts: BlogPost[] = [
 <p>Our clients see an average 73% reduction in HOS violations within the first 90 days.</p>
 
 <h2>Get Your Numbers</h2>
-<p>Want to know exactly what HOS violations are costing your fleet? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact Sentry Logistics</a> for a custom analysis of your potential savings.</p>
+<p>Want to know exactly what HOS violations are costing your fleet? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact Fleet Sentry</a> for a custom analysis of your potential savings.</p>
     `,
   },
   {
     slug: 'dataq-dispute-process',
     title: 'How to Win a DataQ Dispute: The Step-by-Step Process for Carriers',
-    excerpt: '78% of DataQ disputes handled by Sentry Logistics result in violation removal. Here is the exact process we use to challenge incorrect FMCSA violations.',
+    excerpt: '78% of DataQ disputes handled by Fleet Sentry result in violation removal. Here is the exact process we use to challenge incorrect FMCSA violations.',
     category: 'DataQ',
     readTime: '7 min read',
     publishedAt: '2026-03-28',
@@ -1213,12 +1213,12 @@ export const blogPosts: BlogPost[] = [
     authorRole: 'Former DOT Investigator',
     imageUrl: 'https://readdy.ai/api/search-image?query=A%20professional%20office%20desk%20with%20legal%20documents%2C%20a%20laptop%20showing%20a%20government%20website%2C%20and%20a%20coffee%20cup%2C%20clean%20modern%20workspace%2C%20warm%20lighting%2C%20editorial%20photography%20style&width=800&height=450&seq=blog4&orientation=landscape',
     tags: ['DataQ', 'Disputes', 'FMCSA', 'Violations'],
-    metaDescription: 'Learn the DataQ dispute process step by step. See what evidence you need, common mistakes carriers make, and how Sentry Logistics achieves a 78% success rate on violation removals.',
+    metaDescription: 'Learn the DataQ dispute process step by step. See what evidence you need, common mistakes carriers make, and how Fleet Sentry achieves a 78% success rate on violation removals.',
     content: `
 <h2>What Is DataQ?</h2>
 <p>DataQ is the FMCSA's online system that allows motor carriers and drivers to request a review of information recorded in the Motor Carrier Management Information System (MCMIS). If you believe a violation, crash, or inspection is incorrect or unfairly assigned, you can file a DataQ dispute to have it reviewed and potentially removed.</p>
 
-<p>DataQ disputes are one of the most effective tools for improving your CSA score — but most carriers do not use them correctly. The national success rate for self-filed DataQ disputes is approximately 35%. Sentry Logistics's success rate is 78%.</p>
+<p>DataQ disputes are one of the most effective tools for improving your CSA score — but most carriers do not use them correctly. The national success rate for self-filed DataQ disputes is approximately 35%. Fleet Sentry's success rate is 78%.</p>
 
 <h2>What Can You Dispute Through DataQ?</h2>
 
@@ -1241,7 +1241,7 @@ export const blogPosts: BlogPost[] = [
 <li>Violations where the driver was not the carrier's employee at the time</li>
 </ul>
 
-<p>Sentry Logistics reviews every violation on your record and flags the ones with the highest probability of successful dispute.</p>
+<p>Fleet Sentry reviews every violation on your record and flags the ones with the highest probability of successful dispute.</p>
 
 <h3>Step 2: Gather Evidence</h3>
 <p>DataQ disputes live or die on evidence. You need documentation that proves the violation is incorrect. Common evidence includes:</p>
@@ -1273,7 +1273,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>Step 5: Appeal (If Necessary)</h3>
-<p>If the state upholds the violation, you can appeal to FMCSA headquarters. This requires a more formal legal argument and additional evidence. Sentry Logistics handles appeals for Enterprise clients.</p>
+<p>If the state upholds the violation, you can appeal to FMCSA headquarters. This requires a more formal legal argument and additional evidence. Fleet Sentry handles appeals for Enterprise clients.</p>
 
 <h2>Common DataQ Mistakes Carriers Make</h2>
 
@@ -1287,9 +1287,9 @@ export const blogPosts: BlogPost[] = [
 <p>Filing frivolous disputes damages your credibility with FMCSA. Focus on the violations with the strongest evidence and the highest point value.</p>
 
 <h3>Mistake 4: Poor Documentation</h3>
-<p>A blurry photo or an incomplete ELD printout will not convince a state reviewer. Sentry Logistics prepares professional evidence packages with clear timelines, annotated screenshots, and legal citations.</p>
+<p>A blurry photo or an incomplete ELD printout will not convince a state reviewer. Fleet Sentry prepares professional evidence packages with clear timelines, annotated screenshots, and legal citations.</p>
 
-<h2>How Sentry Logistics Handles DataQ Disputes</h2>
+<h2>How Fleet Sentry Handles DataQ Disputes</h2>
 
 <p>Our DataQ dispute service is included in Fleet and Enterprise plans. Here is what we do:</p>
 
@@ -1304,7 +1304,7 @@ export const blogPosts: BlogPost[] = [
 <p>Our 78% success rate is not luck — it is process. We know what evidence works, what language works, and which states are most responsive.</p>
 
 <h2>Start Disputing Today</h2>
-<p>Every incorrect violation on your record is costing you money, insurance points, and CSA score percentile. <a href="/contact">Contact Sentry Logistics</a> for a free violation audit and see how many violations we can remove from your record.</p>
+<p>Every incorrect violation on your record is costing you money, insurance points, and CSA score percentile. <a href="/contact">Contact Fleet Sentry</a> for a free violation audit and see how many violations we can remove from your record.</p>
     `,
   },
   {
@@ -1389,7 +1389,7 @@ export const blogPosts: BlogPost[] = [
 <p>Do not wait for the audit. Establish your driver qualification process, HOS monitoring, maintenance program, and drug testing policy before you start operating.</p>
 
 <h3>Step 2: Use an ELD from Day One</h3>
-<p>ELD compliance is not optional. Choose a reliable ELD provider and train every driver on proper use. Sentry Logistics works with all major ELD providers and can monitor your HOS data in real time.</p>
+<p>ELD compliance is not optional. Choose a reliable ELD provider and train every driver on proper use. Fleet Sentry works with all major ELD providers and can monitor your HOS data in real time.</p>
 
 <h3>Step 3: Create a Maintenance Schedule</h3>
 <p>Document every inspection, repair, and service. Use a digital system if possible — paper records get lost and damaged.</p>
@@ -1398,14 +1398,14 @@ export const blogPosts: BlogPost[] = [
 <p>Document all training. HOS rules, vehicle inspection procedures, accident reporting, and hazmat handling (if applicable). Investigators will ask for training records.</p>
 
 <h3>Step 5: Run a Mock Audit</h3>
-<p>Before FMCSA arrives, have a compliance professional review your files. Sentry Logistics offers new entrant audit preparation as a standalone service. We review your files, identify gaps, and help you fix them before the real audit.</p>
+<p>Before FMCSA arrives, have a compliance professional review your files. Fleet Sentry offers new entrant audit preparation as a standalone service. We review your files, identify gaps, and help you fix them before the real audit.</p>
 
 <h2>What Happens If You Fail?</h2>
 <p>A failed new entrant audit results in a Conditional or Unsatisfactory safety rating. You have 60 days to correct the deficiencies and request a re-audit. If you fail the re-audit, your operating authority can be revoked.</p>
 
 <p>The cost of failure is not just fines — it is the loss of your business. Most brokers and shippers will not work with a carrier that has a Conditional or Unsatisfactory rating.</p>
 
-<h2>Sentry Logistics New Entrant Services</h2>
+<h2>Fleet Sentry New Entrant Services</h2>
 <p>We offer a dedicated new entrant package that includes:</p>
 <ul>
 <li>Complete driver qualification file setup</li>
@@ -1465,7 +1465,7 @@ export const blogPosts: BlogPost[] = [
 <p>ELD falsification is the fastest way to a conditional rating. Real-time monitoring compares ELD data against dispatch records, fuel stops, and toll data to detect inconsistencies. If a driver's ELD shows them parked but your fuel card was used 200 miles away, you know there is a problem.</p>
 
 <h2>What Real-Time Monitoring Looks Like</h2>
-<p>Sentry Logistics's real-time monitoring system integrates with your ELD provider and checks every driver's status every 15 minutes. Here is what we monitor:</p>
+<p>Fleet Sentry's real-time monitoring system integrates with your ELD provider and checks every driver's status every 15 minutes. Here is what we monitor:</p>
 
 <ul>
 <li><strong>HOS limits</strong> — Driving time, on-duty time, break compliance, weekly limits</li>
@@ -1488,7 +1488,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Total cost: $66,364</strong></li>
 </ul>
 
-<p>Now the same fleet with Sentry Logistics real-time monitoring:</p>
+<p>Now the same fleet with Fleet Sentry real-time monitoring:</p>
 <ul>
 <li>15 trucks at $80/truck/month = $14,400/year</li>
 <li>73% reduction in violations = 3 violations/year</li>
@@ -1501,10 +1501,10 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Net savings: $46,423 per year.</strong></p>
 
 <h2>ELD Provider Compatibility</h2>
-<p>Sentry Logistics integrates with all major ELD providers including Motive (KeepTruckin), Samsara, GeoTab, Verizon Connect, Omnitracs, and PeopleNet. Setup takes less than 24 hours and requires no hardware installation.</p>
+<p>Fleet Sentry integrates with all major ELD providers including Motive (KeepTruckin), Samsara, GeoTab, Verizon Connect, Omnitracs, and PeopleNet. Setup takes less than 24 hours and requires no hardware installation.</p>
 
 <h2>Get Started</h2>
-<p>Real-time ELD monitoring is not a luxury — it is insurance against the most common and expensive violations in trucking. <a href="/contact">Contact Sentry Logistics</a> to set up monitoring for your fleet.</p>
+<p>Real-time ELD monitoring is not a luxury — it is insurance against the most common and expensive violations in trucking. <a href="/contact">Contact Fleet Sentry</a> to set up monitoring for your fleet.</p>
     `,
   },
   {
@@ -1579,7 +1579,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Step 4: Fix the Root Cause</h3>
 <p>If unassigned miles are caused by driver forgetfulness, implement a pre-trip checklist that includes ELD login. If they are caused by ELD malfunctions, contact your ELD provider for a fix or replacement.</p>
 
-<h2>How Sentry Logistics Handles Unassigned Miles</h2>
+<h2>How Fleet Sentry Handles Unassigned Miles</h2>
 <p>Unassigned miles resolution is included in our Fleet and Enterprise plans. Here is our process:</p>
 
 <ul>
@@ -1595,7 +1595,7 @@ export const blogPosts: BlogPost[] = [
 <h2>The Bottom Line</h2>
 <p>Unassigned miles are not a minor paperwork issue — they are a direct path to DOT intervention. A carrier with significant unassigned driving time is essentially inviting a compliance audit. The good news: unassigned miles are completely preventable with proper monitoring and process discipline.</p>
 
-<p><a href="/safety-check">Check your DOT number</a> to see if unassigned miles are already on your record, or <a href="/contact">contact Sentry Logistics</a> to set up daily unassigned miles monitoring.</p>
+<p><a href="/safety-check">Check your DOT number</a> to see if unassigned miles are already on your record, or <a href="/contact">contact Fleet Sentry</a> to set up daily unassigned miles monitoring.</p>
     `,
   },
   {
@@ -1682,7 +1682,7 @@ export const blogPosts: BlogPost[] = [
 <h2>How to Lower Your Insurance Costs Through CSA Improvement</h2>
 
 <h3>1. Dispute Incorrect Violations</h3>
-<p>Every incorrect violation on your record is inflating your CSA score and your insurance premium. DataQ disputes can remove these violations and lower your percentile. Sentry Logistics has a 78% success rate on DataQ disputes.</p>
+<p>Every incorrect violation on your record is inflating your CSA score and your insurance premium. DataQ disputes can remove these violations and lower your percentile. Fleet Sentry has a 78% success rate on DataQ disputes.</p>
 
 <h3>2. Fix Root Causes</h3>
 <p>Do not just react to violations — prevent them. Real-time HOS monitoring, daily logbook scrubbing, and proactive maintenance programs address the underlying causes of high CSA scores.</p>
@@ -1693,7 +1693,7 @@ export const blogPosts: BlogPost[] = [
 <h3>4. Shop with Your New Score</h3>
 <p>After improving your CSA score, get quotes from multiple carriers. A 20-point percentile drop can qualify you for a different tier of coverage with significantly better rates.</p>
 
-<h2>The Sentry Logistics Approach</h2>
+<h2>The Fleet Sentry Approach</h2>
 <p>We do not just monitor compliance — we improve the numbers that matter to your bottom line. Our clients see an average 35% improvement in CSA percentile within 6 months, which directly translates to lower insurance premiums.</p>
 
 <p>Here is how we do it:</p>
@@ -1708,7 +1708,7 @@ export const blogPosts: BlogPost[] = [
 <p>Our 78% success rate is not luck — it is process. We know what evidence works, what language works, and which states are most responsive.</p>
 
 <h2>Calculate Your Savings</h2>
-<p>Want to know what your CSA score is costing you in insurance premiums? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact Sentry Logistics</a> for a custom analysis of your potential savings.</p>
+<p>Want to know what your CSA score is costing you in insurance premiums? <a href="/safety-check">Run a free Safety Score Check</a> to see your current percentile, then <a href="/contact">contact Fleet Sentry</a> for a custom analysis of your potential savings.</p>
     `,
   },
 ];

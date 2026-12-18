@@ -22,12 +22,12 @@ export default function TermsPage() {
         <div className="max-w-3xl mx-auto">
           <div className="prose prose-slate max-w-none">
             <p className="text-slate-600 text-sm leading-relaxed mb-8">
-              These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the services provided by Sentry Logistics Compliance LLC (&ldquo;Sentry Logistics,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). By accessing or using our website, services, or products, you agree to be bound by these Terms. If you do not agree, do not use our services.
+              These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the services provided by Fleet Sentry Compliance LLC (&ldquo;Fleet Sentry,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). By accessing or using our website, services, or products, you agree to be bound by these Terms. If you do not agree, do not use our services.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">1. Services Description</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              Sentry Logistics provides trucking compliance services including HOS monitoring, logbook scrubbing, DOT audit preparation, DataQ dispute support, and related consulting services. Our services are designed to assist motor carriers in maintaining compliance with Federal Motor Carrier Safety Administration (FMCSA) regulations. We do not provide legal advice, and our services do not create an attorney-client relationship.
+              Fleet Sentry provides trucking compliance services including HOS monitoring, logbook scrubbing, DOT audit preparation, DataQ dispute support, and related consulting services. Our services are designed to assist motor carriers in maintaining compliance with Federal Motor Carrier Safety Administration (FMCSA) regulations. We do not provide legal advice, and our services do not create an attorney-client relationship.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">2. Account Registration</h2>
@@ -75,7 +75,7 @@ export default function TermsPage() {
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">5. Data and ELD Access</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              To provide our services, you must grant Sentry Logistics access to your ELD data and related fleet information. You represent that you have the authority to grant this access and that doing so does not violate any agreement with your ELD provider. We will use this data solely for the purpose of providing compliance services to you and will not share it with third parties except as described in our Privacy Policy or as required by law.
+              To provide our services, you must grant Fleet Sentry access to your ELD data and related fleet information. You represent that you have the authority to grant this access and that doing so does not violate any agreement with your ELD provider. We will use this data solely for the purpose of providing compliance services to you and will not share it with third parties except as described in our Privacy Policy or as required by law.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">6. Limitation of Liability</h2>
@@ -90,7 +90,7 @@ export default function TermsPage() {
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">8. Indemnification</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              You agree to indemnify and hold harmless Sentry Logistics, its officers, directors, employees, and agents from any claims, damages, losses, or expenses (including reasonable attorneys\' fees) arising out of your use of our services, your violation of these Terms, or your violation of any rights of a third party.
+              You agree to indemnify and hold harmless Fleet Sentry, its officers, directors, employees, and agents from any claims, damages, losses, or expenses (including reasonable attorneys\' fees) arising out of your use of our services, your violation of these Terms, or your violation of any rights of a third party.
             </p>
 
             <h2 className="text-xl font-bold text-[#0F172A] mt-8 mb-4">9. Governing Law</h2>
@@ -108,9 +108,9 @@ export default function TermsPage() {
               If you have questions about these Terms, please contact us:
             </p>
             <div className="bg-slate-50 rounded-xl p-5 border border-slate-100">
-              <p className="text-slate-700 text-sm font-medium mb-1">Sentry Logistics Compliance LLC</p>
+              <p className="text-slate-700 text-sm font-medium mb-1">Fleet Sentry Compliance LLC</p>
               <p className="text-slate-500 text-sm">Dallas, TX</p>
-              <p className="text-slate-500 text-sm">Email: legal@sentrylogistics.com</p>
+              <p className="text-slate-500 text-sm">Email: legal@fleetsentry.co</p>
               <p className="text-slate-500 text-sm">Phone: +1 (541) 216-5007</p>
             </div>
           </div>

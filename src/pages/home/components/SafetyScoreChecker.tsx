@@ -144,7 +144,7 @@ function downloadPdfReport(report: SafetyReport) {
 <html>
 <head>
   <meta charset="UTF-8" />
-  <title>Sentry Logistics Safety Risk Report — DOT ${report.dotNumber}</title>
+  <title>Fleet Sentry Safety Risk Report — DOT ${report.dotNumber}</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -214,15 +214,15 @@ function downloadPdfReport(report: SafetyReport) {
 
   <div class="ai-box">
     <div class="ai-title">AI Risk Assessment</div>
-    <div class="ai-text">You have <span class="red">${report.criticalViolations} critical violation${report.criticalViolations !== 1 ? 's' : ''}</span> in the last ${report.monthsAnalyzed} months. These will cost you an average of <strong>$${report.estimatedAuditCost.toLocaleString()}</strong> in an audit. Sentry Logistics can resolve these violations and keep your CSA score clean for <strong>$150/truck/mo</strong> — less than the cost of a single violation.</div>
+    <div class="ai-text">You have <span class="red">${report.criticalViolations} critical violation${report.criticalViolations !== 1 ? 's' : ''}</span> in the last ${report.monthsAnalyzed} months. These will cost you an average of <strong>$${report.estimatedAuditCost.toLocaleString()}</strong> in an audit. Fleet Sentry can resolve these violations and keep your CSA score clean for <strong>$150/truck/mo</strong> — less than the cost of a single violation.</div>
   </div>
 
   <div class="cta-box">
     <div class="cta-title">Ready to Fix This? — $150/truck/mo</div>
-    <div class="cta-sub">Visit sentrylogistics.com/contact or call 1-541-216-5007 to get started today</div>
+    <div class="cta-sub">Visit fleetsentry.co/contact or call 1-541-216-5007 to get started today</div>
   </div>
 
-  <div class="footer">This report is generated from publicly available FMCSA SMS data. Sentry Logistics is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Sentry Logistics.</div>
+  <div class="footer">This report is generated from publicly available FMCSA SMS data. Fleet Sentry is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Fleet Sentry.</div>
 </body>
 </html>`;
 
@@ -333,7 +333,7 @@ function RiskReport({ report, onReset }: { report: SafetyReport; onReset: () => 
             <p className="text-slate-300 text-[11px] leading-relaxed">
               You have <span className="text-red-400 font-bold">{report.criticalViolations} critical violations</span> in the last {report.monthsAnalyzed} months.
               These will cost you an average of <span className="text-[#F97316] font-bold">${report.estimatedAuditCost.toLocaleString()}</span> in an audit.
-              Sentry Logistics can fix this for <span className="text-emerald-400 font-bold">$150/mo</span>.
+              Fleet Sentry can fix this for <span className="text-emerald-400 font-bold">$150/mo</span>.
             </p>
           </div>
         </div>
@@ -356,7 +356,7 @@ function RiskReport({ report, onReset }: { report: SafetyReport; onReset: () => 
             Download Report
           </button>
           <a
-            href={`mailto:?subject=${encodeURIComponent(`DOT ${report.dotNumber} — ${report.criticalViolations} Critical Violations Found`)}&body=${encodeURIComponent(`Hi,\n\nI just ran a free safety check on our DOT number (${report.dotNumber}) and the results are concerning.\n\n--- RISK SUMMARY ---\nCarrier: ${report.carrierName}\nDOT Number: ${report.dotNumber}\nRisk Level: ${report.riskLevel.toUpperCase()}\nCSA Percentile: ${report.csaPercentile}%\nCritical Violations: ${report.criticalViolations}\nTotal Violations: ${report.totalViolations}\nEstimated Audit Cost: $${report.estimatedAuditCost.toLocaleString()}\n\n--- VIOLATIONS (Last ${report.monthsAnalyzed} Months) ---\n${report.violations.map(v => `• [${v.severity.toUpperCase()}] ${v.description} (Code ${v.code}) — ${v.count}x occurrences, avg fine $${v.avgFine.toLocaleString()}`).join('\n')}\n\n--- AI RISK ASSESSMENT ---\nWe have ${report.criticalViolations} critical violation(s) in the last ${report.monthsAnalyzed} months. These could cost us $${report.estimatedAuditCost.toLocaleString()} in an audit. Sentry Logistics can fix this for $150/truck/mo.\n\nCheck your own DOT number free: https://sentrylogistics.com/safety-check\nFix compliance issues: https://sentrylogistics.com/contact\n\nThis report was generated from public FMCSA SMS data via Sentry Logistics.`)}`}
+            href={`mailto:?subject=${encodeURIComponent(`DOT ${report.dotNumber} — ${report.criticalViolations} Critical Violations Found`)}&body=${encodeURIComponent(`Hi,\n\nI just ran a free safety check on our DOT number (${report.dotNumber}) and the results are concerning.\n\n--- RISK SUMMARY ---\nCarrier: ${report.carrierName}\nDOT Number: ${report.dotNumber}\nRisk Level: ${report.riskLevel.toUpperCase()}\nCSA Percentile: ${report.csaPercentile}%\nCritical Violations: ${report.criticalViolations}\nTotal Violations: ${report.totalViolations}\nEstimated Audit Cost: $${report.estimatedAuditCost.toLocaleString()}\n\n--- VIOLATIONS (Last ${report.monthsAnalyzed} Months) ---\n${report.violations.map(v => `• [${v.severity.toUpperCase()}] ${v.description} (Code ${v.code}) — ${v.count}x occurrences, avg fine $${v.avgFine.toLocaleString()}`).join('\n')}\n\n--- AI RISK ASSESSMENT ---\nWe have ${report.criticalViolations} critical violation(s) in the last ${report.monthsAnalyzed} months. These could cost us $${report.estimatedAuditCost.toLocaleString()} in an audit. Fleet Sentry can fix this for $150/truck/mo.\n\nCheck your own DOT number free: https://fleetsentry.co/safety-check\nFix compliance issues: https://fleetsentry.co/contact\n\nThis report was generated from public FMCSA SMS data via Fleet Sentry.`)}`}
             className="flex items-center justify-center gap-1.5 border border-slate-600 hover:border-[#F97316]/60 text-slate-400 hover:text-[#F97316] px-3 py-2.5 rounded-full text-[11px] font-semibold transition-all cursor-pointer whitespace-nowrap"
           >
             <i className="ri-mail-send-line text-xs" />

@@ -18,7 +18,7 @@ const services: Service[] = [
     icon: 'ri-radar-line',
     title: 'Real-Time HOS Monitoring',
     subtitle: 'Hours of Service | 24/7 Coverage',
-    description: 'Sentry Logistics monitors your entire fleet\'s Hours of Service in real time, across every driver and every shift. We catch violations before they become citations.',
+    description: 'Fleet Sentry monitors your entire fleet\'s Hours of Service in real time, across every driver and every shift. We catch violations before they become citations.',
     features: [
       'Live HOS monitoring dashboard',
       'Proactive violation alerts',

@@ -94,7 +94,7 @@ export default function ContactPage() {
                 <div className="space-y-4">
                   {[
                     { icon: 'ri-phone-line', label: '24/7 Driver Support', value: '+1 (541) 216-5007', href: 'tel:+15412165007' },
-                    { icon: 'ri-mail-line', label: 'Email Us', value: 'compliance@sentrylogistics.com', href: 'mailto:compliance@sentrylogistics.com' },
+                    { icon: 'ri-mail-line', label: 'Email Us', value: 'compliance@fleetsentry.co', href: 'mailto:compliance@fleetsentry.co' },
                     { icon: 'ri-map-pin-line', label: 'Headquarters', value: 'Dallas, TX', href: null },
                     { icon: 'ri-time-line', label: 'Response Time', value: 'Within 2 business hours', href: null },
                   ].map((item) => (
@@ -170,7 +170,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="text-white text-2xl font-black mb-3">We Got Your Info!</h3>
                   <p className="text-slate-400 text-base max-w-md mx-auto leading-relaxed">
-                    A Sentry Logistics compliance specialist will pull your FMCSA data and reach out within 2 business hours — ready to talk real numbers.
+                    A Fleet Sentry compliance specialist will pull your FMCSA data and reach out within 2 business hours — ready to talk real numbers.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
                     <button

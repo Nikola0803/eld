@@ -6,7 +6,7 @@ const leadership = [
   {
     name: 'Sarah Mitchell',
     role: 'Chief Compliance Officer',
-    bio: 'Former FMCSA DOT Investigator with 12 years of field experience. Led over 300 compliance audits before founding Sentry Logistics.',
+    bio: 'Former FMCSA DOT Investigator with 12 years of field experience. Led over 300 compliance audits before founding Fleet Sentry.',
     image: 'https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20confident%20woman%20in%20her%2040s%20wearing%20a%20navy%20blazer%2C%20neutral%20studio%20background%2C%20warm%20professional%20lighting%2C%20corporate%20portrait%20photography%20style&width=400&height=400&seq=team1&orientation=squarish',
   },
   {
@@ -48,7 +48,7 @@ const specialists = [
   {
     name: 'Lisa Park',
     role: 'HOS Monitoring Analyst',
-    bio: 'Monitors 500+ drivers daily across Sentry Logistics clients. Catches violations before they happen.',
+    bio: 'Monitors 500+ drivers daily across Fleet Sentry clients. Catches violations before they happen.',
   },
   {
     name: 'James Henderson',
@@ -70,7 +70,7 @@ export default function TeamPage() {
       {/* Hero */}
       <section className="pt-32 pb-14 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">The People Behind Sentry Logistics</span>
+          <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">The People Behind Fleet Sentry</span>
           <h1 className="text-5xl font-black text-white mt-3 mb-5" style={{ fontFamily: "'Inter', sans-serif" }}>
             Our Team
           </h1>
@@ -86,7 +86,7 @@ export default function TeamPage() {
           <div className="text-center mb-14">
             <span className="text-[#F97316] text-sm font-bold uppercase tracking-widest">Leadership</span>
             <h2 className="text-4xl font-black text-[#0F172A] mt-3" style={{ fontFamily: "'Inter', sans-serif" }}>
-              The People Steering Sentry Logistics
+              The People Steering Fleet Sentry
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

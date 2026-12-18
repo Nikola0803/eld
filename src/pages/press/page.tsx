@@ -5,38 +5,38 @@ import Footer from '@/pages/home/components/Footer';
 const pressReleases = [
   {
     date: 'April 15, 2026',
-    title: 'Sentry Logistics Achieves 100% New Entrant Safety Audit Pass Rate for Fourth Consecutive Year',
-    excerpt: 'Sentry Logistics announces that every carrier guided through the FMCSA New Entrant Safety Audit process in 2025 passed on their first attempt, marking four years of perfect results.',
+    title: 'Fleet Sentry Achieves 100% New Entrant Safety Audit Pass Rate for Fourth Consecutive Year',
+    excerpt: 'Fleet Sentry announces that every carrier guided through the FMCSA New Entrant Safety Audit process in 2025 passed on their first attempt, marking four years of perfect results.',
     tag: 'Company News',
   },
   {
     date: 'March 22, 2026',
-    title: 'Sentry Logistics Launches Premium Analytics Dashboard for Fleet and Enterprise Clients',
+    title: 'Fleet Sentry Launches Premium Analytics Dashboard for Fleet and Enterprise Clients',
     excerpt: 'New real-time compliance dashboard provides per-driver and per-truck analytics, full audit trails, and regulatory transparency logs for Fleet and Enterprise plan subscribers.',
     tag: 'Product',
   },
   {
     date: 'February 10, 2026',
-    title: 'Sentry Logistics Expands Team with Former DOT Investigators to Meet Growing Demand',
+    title: 'Fleet Sentry Expands Team with Former DOT Investigators to Meet Growing Demand',
     excerpt: 'Company hires three former FMCSA compliance officers to support rapid growth in carrier onboarding and audit preparation services.',
     tag: 'Company News',
   },
   {
     date: 'January 8, 2026',
-    title: 'Sentry Logistics Clients See Average 73% Reduction in HOS Violations Within 90 Days',
+    title: 'Fleet Sentry Clients See Average 73% Reduction in HOS Violations Within 90 Days',
     excerpt: 'Annual client impact report shows measurable compliance improvements across all fleet sizes, with the strongest results in real-time monitored accounts.',
     tag: 'Data',
   },
   {
     date: 'November 18, 2025',
-    title: 'Sentry Logistics Responds to FMCSA Drug and Alcohol Clearinghouse Phase 2 Requirements',
+    title: 'Fleet Sentry Responds to FMCSA Drug and Alcohol Clearinghouse Phase 2 Requirements',
     excerpt: 'Company updates compliance protocols to help carriers navigate expanded employer query requirements and state CDL integration under Phase 2.',
     tag: 'Regulation',
   },
   {
     date: 'October 3, 2025',
-    title: 'Sentry Logistics Named to Inc. 5000 Fastest-Growing Private Companies',
-    excerpt: 'Sentry Logistics ranks #847 on the 2025 Inc. 5000 list with 487% revenue growth over three years, driven by demand for outsourced compliance services.',
+    title: 'Fleet Sentry Named to Inc. 5000 Fastest-Growing Private Companies',
+    excerpt: 'Fleet Sentry ranks #847 on the 2025 Inc. 5000 list with 487% revenue growth over three years, driven by demand for outsourced compliance services.',
     tag: 'Awards',
   },
 ];
@@ -46,19 +46,19 @@ const mediaMentions = [
     outlet: 'Transport Topics',
     title: 'Outsourced Compliance: How Small Fleets Are Staying DOT-Ready Without Full-Time Staff',
     date: 'March 2026',
-    quote: 'Sentry Logistics has built a model that makes enterprise-level compliance accessible to fleets as small as one truck.',
+    quote: 'Fleet Sentry has built a model that makes enterprise-level compliance accessible to fleets as small as one truck.',
   },
   {
     outlet: 'Fleet Owner Magazine',
     title: 'The Real Cost of HOS Violations in 2026',
     date: 'February 2026',
-    quote: 'Sentry Logistics\'s data shows that a 10-truck fleet without real-time monitoring pays an average of $34,276 per year in fines, insurance increases, and lost revenue.',
+    quote: 'Fleet Sentry\'s data shows that a 10-truck fleet without real-time monitoring pays an average of $34,276 per year in fines, insurance increases, and lost revenue.',
   },
   {
     outlet: 'Overdrive',
     title: 'DataQ Disputes: Why Most Carriers Fail and How Some Win',
     date: 'January 2026',
-    quote: 'Sentry Logistics reports a 78% success rate on DataQ disputes — more than double the national average for self-filed disputes.',
+    quote: 'Fleet Sentry reports a 78% success rate on DataQ disputes — more than double the national average for self-filed disputes.',
   },
 ];
 
@@ -75,7 +75,7 @@ export default function PressPage() {
             Press
           </h1>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            News, announcements, and media coverage about Sentry Logistics and the trucking compliance industry.
+            News, announcements, and media coverage about Fleet Sentry and the trucking compliance industry.
           </p>
         </div>
       </section>
@@ -144,11 +144,11 @@ export default function PressPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="mailto:press@sentrylogistics.com"
+              href="mailto:press@fleetsentry.co"
               className="bg-[#F97316] hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold text-sm transition-all cursor-pointer whitespace-nowrap inline-flex items-center justify-center gap-2"
             >
               <i className="ri-mail-line" />
-              press@sentrylogistics.com
+              press@fleetsentry.co
             </a>
             <a
               href="tel:+15412165007"

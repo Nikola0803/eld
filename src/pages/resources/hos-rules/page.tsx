@@ -125,7 +125,7 @@ export default function HOSRulesPage() {
             HOS violations are the #1 cause of DOT fines
           </h2>
           <p className="text-slate-400 text-base mb-8">
-            Sentry Logistics monitors every driver every 15 minutes and alerts you before violations happen. Our clients see a 73% reduction in HOS violations within 90 days.
+            Fleet Sentry monitors every driver every 15 minutes and alerts you before violations happen. Our clients see a 73% reduction in HOS violations within 90 days.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact" className="bg-[#F97316] hover:bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">
