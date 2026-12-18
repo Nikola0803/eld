@@ -109,7 +109,7 @@ export default function Footer() {
       <div className="border-t border-slate-700 px-6 py-6">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-xs">
-            &copy; {new Date().getFullYear()} Fleet Sentry. All rights reserved. DOT Compliance Agency | Outsourced ELD Support | FMCSA Logbook Auditing
+            &copy; {new Date().getFullYear()} Fleet Sentry Logistics. All rights reserved. DOT Compliance Agency | Outsourced ELD Support | FMCSA Logbook Auditing
           </p>
           <div className="flex items-center gap-3">
             {['ri-linkedin-fill', 'ri-twitter-x-fill', 'ri-facebook-fill', 'ri-youtube-fill'].map((icon) => (

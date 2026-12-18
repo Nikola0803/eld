@@ -45,7 +45,7 @@ export default function BlogPostPage() {
       },
       publisher: {
         '@type': 'Organization',
-        name: 'Fleet Sentry',
+        name: 'Fleet Sentry Logistics',
         logo: {
           '@type': 'ImageObject',
           url: 'https://fleetsentry.co/favicon.svg',

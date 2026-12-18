@@ -222,7 +222,7 @@ function downloadPdfReport(report: SafetyReport) {
     <div class="cta-sub">Visit fleetsentry.co/contact or call 1-541-216-5007 to get started today</div>
   </div>
 
-  <div class="footer">This report is generated from publicly available FMCSA SMS data. Fleet Sentry is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Fleet Sentry.</div>
+  <div class="footer">This report is generated from publicly available FMCSA SMS data. Fleet Sentry is not affiliated with FMCSA. Data is for informational purposes only. &copy; ${new Date().getFullYear()} Fleet Sentry Logistics.</div>
 </body>
 </html>`;
 
