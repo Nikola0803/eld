@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fleet Sentry">
   <rect width="64" height="64" rx="14" fill="#0F172A"/>
-  <path d="M17 22c8-8 22-8 30 0M22 28c5-5 15-5 20 0M28 34c2-2 6-2 8 0" fill="none" stroke="#F97316" stroke-linecap="round" stroke-width="4"/>
-  <path d="M18 39h11l7-7h10L32 51H18z" fill="#fff"/>
-  <path d="M33 51l9-9h8l-12 12z" fill="#F97316"/>
+  <path d="M15 17c6-6 16-6 22 0M19 22c4-4 10-4 14 0M23 27c2-2 4-2 6 0" fill="none" stroke="#F97316" stroke-linecap="round" stroke-width="3.5"/>
+  <path d="M13 31h26l-5 6H22v6h10l-5 6h-8v7h-6z" fill="#fff"/>
+  <path d="M32 31h17l-5 6h-8l5 6h10l-6 6H31l-6-6 7-6z" fill="#F97316"/>
+  <path d="M12 52h40" stroke="#F97316" stroke-linecap="round" stroke-width="3"/>
+  <path d="M19 44h13l4 4v4H18v-5z" fill="#fff"/>
+  <path d="M30 44h7l4 4v4h-7v-4z" fill="#fff"/>
+  <circle cx="23" cy="53" r="3" fill="#0F172A" stroke="#fff" stroke-width="2"/>
+  <circle cx="36" cy="53" r="3" fill="#0F172A" stroke="#fff" stroke-width="2"/>
 </svg>
