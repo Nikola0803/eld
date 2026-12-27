@@ -21,10 +21,10 @@ export default function ContactSection() {
 
     setStatus('sending');
     try {
-      const res = await fetch('https://readdy.ai/api/form/d7k73t9pbfq34cgbkrb0', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: params.toString(),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(params)),
       });
       if (res.ok) {
         setStatus('success');
@@ -86,10 +86,10 @@ export default function ContactSection() {
             ) : (
               <form
                 onSubmit={handleSubmit}
-                data-readdy-form
                 id="fleet-audit-form"
                 className="space-y-5"
               >
+                <input type="text" name="_hp" tabIndex={-1} autoComplete="off" className="absolute left-[-9999px] w-px h-px opacity-0" aria-hidden="true" />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label className="block text-slate-300 text-xs font-semibold uppercase tracking-wider mb-2">First Name</label>

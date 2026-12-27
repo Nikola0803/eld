@@ -46,10 +46,10 @@ export default function ContactPage() {
 
     setStatus('sending');
     try {
-      const res = await fetch('https://readdy.ai/api/form/d7l81qr9e0v02gt2asq0', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: params.toString(),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(params)),
       });
       if (res.ok) {
         setStatus('success');
@@ -190,10 +190,10 @@ export default function ContactPage() {
               ) : (
                 <form
                   onSubmit={handleSubmit}
-                  data-readdy-form
                   id="fleet-sentry-sales-contact-form"
                   className="space-y-7"
                 >
+                  <input type="text" name="_hp" tabIndex={-1} autoComplete="off" className="absolute left-[-9999px] w-px h-px opacity-0" aria-hidden="true" />
                   {/* Section: Who are you */}
                   <div>
                     <p className="text-[#F97316] text-[10px] font-black uppercase tracking-widest mb-4">About You</p>
