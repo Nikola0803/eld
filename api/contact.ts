@@ -27,6 +27,23 @@ function escapeHtml(value: string): string {
     .replace(/"/g, '&quot;');
 }
 
+async function verifyCaptcha(token: string, remoteIp: string | undefined): Promise<boolean> {
+  const secret = process.env.RECAPTCHA_SECRET_KEY;
+  if (!secret) return true; // captcha not configured yet; don't block submissions
+
+  const params = new URLSearchParams({ secret, response: token });
+  if (remoteIp) params.append('remoteip', remoteIp);
+
+  const verifyRes = await fetch('https://www.google.com/recaptcha/api/siteverify', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: params.toString(),
+  });
+  if (!verifyRes.ok) return false;
+  const result = (await verifyRes.json()) as { success?: boolean };
+  return result.success === true;
+}
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') {
     res.status(405).json({ ok: false, error: 'Method not allowed' });
@@ -53,6 +70,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   if (!email || !firstName) {
     res.status(400).json({ ok: false, error: 'Missing required fields' });
+    return;
+  }
+
+  const captchaToken = typeof body.captcha_token === 'string' ? body.captcha_token : '';
+  const remoteIp = (req.headers['x-forwarded-for'] as string | undefined)?.split(',')[0]?.trim();
+  const captchaOk = await verifyCaptcha(captchaToken, remoteIp);
+  if (!captchaOk) {
+    res.status(400).json({ ok: false, error: 'Captcha verification failed' });
     return;
   }
 

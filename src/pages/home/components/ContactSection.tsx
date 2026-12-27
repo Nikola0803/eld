@@ -1,11 +1,13 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import Captcha, { type CaptchaHandle } from '@/components/Captcha';
 
 const ELD_PROVIDERS = ['Motive (KeepTruckin)', 'Samsara', 'GeoTab', 'Verizon Connect', 'Omnitracs', 'PeopleNet', 'Other'];
 const FLEET_SIZES = ['1 truck (Owner-Operator)', '2–5 trucks', '6–15 trucks', '16–50 trucks', '51–200 trucks', '200+ trucks'];
 
 export default function ContactSection() {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error' | 'captcha'>('idle');
   const [charCount, setCharCount] = useState(0);
+  const captchaRef = useRef<CaptchaHandle>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -14,10 +16,17 @@ export default function ContactSection() {
     const msg = data.get('message') as string;
     if (msg && msg.length > 500) return;
 
+    const captchaToken = captchaRef.current?.getValue() ?? '';
+    if (!captchaToken) {
+      setStatus('captcha');
+      return;
+    }
+
     const params = new URLSearchParams();
     data.forEach((value, key) => {
       if (typeof value === 'string') params.append(key, value);
     });
+    params.append('captcha_token', captchaToken);
 
     setStatus('sending');
     try {
@@ -35,6 +44,8 @@ export default function ContactSection() {
       }
     } catch {
       setStatus('error');
+    } finally {
+      captchaRef.current?.reset();
     }
   };
 
@@ -56,7 +67,7 @@ export default function ContactSection() {
             <div className="space-y-6">
               {[
                 { icon: 'ri-phone-line', title: '24/7 Driver Support Line', value: '+1 (541) 216-5007' },
-                { icon: 'ri-mail-line', title: 'Email', value: 'compliance@fleetsentry.co' },
+                { icon: 'ri-mail-line', title: 'Email', value: 'office@fleetsentry.co' },
                 { icon: 'ri-map-pin-line', title: 'Headquarters', value: 'Dallas, TX — Serving all 48 contiguous states' },
               ].map((item) => (
                 <div key={item.title} className="flex items-start gap-4">
@@ -186,6 +197,11 @@ export default function ContactSection() {
                   <p className={`text-xs mt-1 text-right ${charCount > 480 ? 'text-red-400' : 'text-slate-500'}`}>{charCount}/500</p>
                 </div>
 
+                <Captcha ref={captchaRef} />
+
+                {status === 'captcha' && (
+                  <p className="text-red-400 text-sm">Please check the box to confirm you're not a robot.</p>
+                )}
                 {status === 'error' && (
                   <p className="text-red-400 text-sm">Something went wrong. Please try again or call our support line.</p>
                 )}
