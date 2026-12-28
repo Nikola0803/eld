@@ -20,12 +20,12 @@ const steps = [
   {
     icon: 'ri-database-2-line',
     title: 'We Pull Your FMCSA Data',
-    desc: 'We query the public FMCSA SMS database and retrieve your CSA scores, violation history, and inspection records.',
+    desc: 'We query FMCSA\'s public SMS database live and retrieve your real BASIC percentiles and violation counts.',
   },
   {
     icon: 'ri-sparkling-2-line',
-    title: 'AI Generates Your Risk Report',
-    desc: 'Our AI analyzes your data and calculates your real audit exposure — in dollars — so you know exactly what\'s at stake.',
+    title: 'See What FMCSA Already Flags',
+    desc: 'We show you exactly which BASIC categories are above FMCSA\'s own published intervention threshold, straight from their data.',
   },
   {
     icon: 'ri-shield-check-line',
@@ -140,12 +140,10 @@ export default function SafetyCheckPage() {
               </p>
               <div className="space-y-3">
                 {[
-                  { icon: 'ri-bar-chart-2-line', label: 'CSA Percentile Score', desc: 'Your ranking vs. all carriers in your category' },
-                  { icon: 'ri-error-warning-line', label: 'Violation History', desc: 'Every violation by code, severity, and fine amount' },
-                  { icon: 'ri-money-dollar-circle-line', label: 'Audit Cost Exposure', desc: 'Estimated dollar risk if you get audited today' },
-                  { icon: 'ri-time-line', label: 'HOS Compliance Trend', desc: 'Hours-of-service patterns over the last 24 months' },
-                  { icon: 'ri-file-list-3-line', label: 'Driver Qualification Gaps', desc: 'Missing or expired DQF items that trigger violations' },
-                  { icon: 'ri-shield-flash-line', label: 'Intervention Risk Level', desc: 'Likelihood of FMCSA intervention based on your scores' },
+                  { icon: 'ri-bar-chart-2-line', label: 'BASIC Percentile Scores', desc: 'Your public percentile for each BASIC category FMCSA publishes' },
+                  { icon: 'ri-error-warning-line', label: 'Violation & Inspection Counts', desc: 'How many violations and inspections-with-violations per BASIC' },
+                  { icon: 'ri-shield-flash-line', label: "FMCSA's Own Threshold Flags", desc: 'Which BASICs are above FMCSA\'s published intervention threshold' },
+                  { icon: 'ri-file-list-3-line', label: 'Operating Status', desc: 'Allowed-to-operate and out-of-service status from FMCSA' },
                 ].map((item) => (
                   <div key={item.label} className="flex items-start gap-3 bg-slate-800/30 border border-slate-700/30 rounded-xl p-3.5">
                     <div className="w-8 h-8 flex items-center justify-center bg-[#F97316]/10 rounded-lg shrink-0">
