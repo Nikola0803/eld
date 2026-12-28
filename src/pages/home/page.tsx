@@ -8,7 +8,6 @@ import SocialProof from './components/SocialProof';
 import PricingPreview from './components/PricingPreview';
 import FAQ from './components/FAQ';
 import ContactSection from './components/ContactSection';
-import BlogSection from './components/BlogSection';
 import Roadmap from './components/Roadmap';
 import Footer from './components/Footer';
 import StickyBar from './components/StickyBar';
@@ -44,9 +43,6 @@ export default function HomePage() {
 
       {/* ── CONVERSION: Final CTA ── */}
       <ContactSection />
-
-      {/* ── CONTENT: SEO & nurture — for those not ready yet ── */}
-      <BlogSection />
 
       {/* ── FUTURE: Vision — low priority, bottom of page ── */}
       <Roadmap />
