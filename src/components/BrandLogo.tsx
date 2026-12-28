@@ -5,7 +5,7 @@ export default function BrandLogo({ compact = false }: { compact?: boolean }) {
     <img
       src={logo}
       alt="Fleet Sentry"
-      className={compact ? 'h-9 w-auto object-contain' : 'h-11 w-auto object-contain'}
+      className={compact ? 'h-14 w-auto object-contain' : 'h-16 w-auto object-contain'}
     />
   );
 }
