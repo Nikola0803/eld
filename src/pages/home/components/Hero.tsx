@@ -40,7 +40,7 @@ const SPOTS_LEFT = 3;
 export default function Hero() {
   const { d, h, m, s } = useCountdown();
   return (
-    <section className="relative h-screen min-h-[700px] bg-[#0F172A] flex items-center overflow-hidden">
+    <section className="relative h-screen min-h-[700px] bg-[#0F172A] flex items-start lg:items-center overflow-hidden">
       {/* Background image */}
       <div className="absolute inset-0">
         <img
