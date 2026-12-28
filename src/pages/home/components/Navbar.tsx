@@ -18,7 +18,7 @@ export default function Navbar() {
         scrolled ? 'bg-[#0F172A] shadow-lg' : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center cursor-pointer" aria-label="Fleet Sentry home">
           <BrandLogo compact />

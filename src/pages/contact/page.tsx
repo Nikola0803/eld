@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '@/pages/home/components/Navbar';
 import Footer from '@/pages/home/components/Footer';
+import Captcha, { type CaptchaHandle } from '@/components/Captcha';
 import { submitEnquiry } from '@/lib/crm';
 
 const ELD_PROVIDERS = ['Motive (KeepTruckin)', 'Samsara', 'GeoTab', 'Verizon Connect', 'Omnitracs', 'PeopleNet', 'Other / Not Sure'];
@@ -20,9 +21,10 @@ const URGENCY_OPTIONS = ['ASAP — audit is imminent', 'Within 30 days', 'Within
 const HEARD_FROM = ['Cold email', 'Google search', 'Referral from another carrier', 'LinkedIn', 'Industry event', 'Other'];
 
 export default function ContactPage() {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error' | 'captcha'>('idle');
   const [charCount, setCharCount] = useState(0);
   const [selectedPains, setSelectedPains] = useState<string[]>([]);
+  const captchaRef = useRef<CaptchaHandle>(null);
 
   const togglePain = (pain: string) => {
     setSelectedPains((prev) =>
@@ -37,6 +39,12 @@ export default function ContactPage() {
     const msg = data.get('additional_context') as string;
     if (msg && msg.length > 500) return;
 
+    const captchaToken = captchaRef.current?.getValue() ?? '';
+    if (!captchaToken) {
+      setStatus('captcha');
+      return;
+    }
+
     const params = new URLSearchParams();
     data.forEach((value, key) => {
       if (typeof value === 'string') params.append(key, value);
@@ -44,6 +52,7 @@ export default function ContactPage() {
     if (selectedPains.length > 0) {
       params.append('pain_points', selectedPains.join(', '));
     }
+    params.append('captcha_token', captchaToken);
 
     submitEnquiry({
       name: [data.get('first_name'), data.get('last_name')].filter(Boolean).join(' ').trim(),
@@ -55,10 +64,10 @@ export default function ContactPage() {
 
     setStatus('sending');
     try {
-      const res = await fetch('https://readdy.ai/api/form/d7l81qr9e0v02gt2asq0', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: params.toString(),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(params)),
       });
       if (res.ok) {
         setStatus('success');
@@ -70,6 +79,8 @@ export default function ContactPage() {
       }
     } catch {
       setStatus('error');
+    } finally {
+      captchaRef.current?.reset();
     }
   };
 
@@ -103,7 +114,7 @@ export default function ContactPage() {
                 <div className="space-y-4">
                   {[
                     { icon: 'ri-phone-line', label: '24/7 Driver Support', value: '+1 (541) 216-5007', href: 'tel:+15412165007' },
-                    { icon: 'ri-mail-line', label: 'Email Us', value: 'compliance@fleetsentry.co', href: 'mailto:compliance@fleetsentry.co' },
+                    { icon: 'ri-mail-line', label: 'Email Us', value: 'office@fleetsentry.co', href: 'mailto:office@fleetsentry.co' },
                     { icon: 'ri-map-pin-line', label: 'Headquarters', value: 'Dallas, TX', href: null },
                     { icon: 'ri-time-line', label: 'Response Time', value: 'Within 2 business hours', href: null },
                   ].map((item) => (
@@ -199,10 +210,10 @@ export default function ContactPage() {
               ) : (
                 <form
                   onSubmit={handleSubmit}
-                  data-readdy-form
                   id="fleet-sentry-sales-contact-form"
                   className="space-y-7"
                 >
+                  <input type="text" name="_hp" tabIndex={-1} autoComplete="off" className="absolute left-[-9999px] w-px h-px opacity-0" aria-hidden="true" />
                   {/* Section: Who are you */}
                   <div>
                     <p className="text-[#F97316] text-[10px] font-black uppercase tracking-widest mb-4">About You</p>
@@ -355,6 +366,14 @@ export default function ContactPage() {
                     <p className={`text-[11px] mt-1 text-right ${charCount > 480 ? 'text-red-400' : 'text-slate-600'}`}>{charCount}/500</p>
                   </div>
 
+                  <Captcha ref={captchaRef} />
+
+                  {status === 'captcha' && (
+                    <div className="bg-red-500/10 border border-red-500/30 text-red-400 text-sm px-4 py-3 rounded-xl flex items-center gap-2">
+                      <i className="ri-error-warning-line" />
+                      Please check the box to confirm you're not a robot.
+                    </div>
+                  )}
                   {status === 'error' && (
                     <div className="bg-red-500/10 border border-red-500/30 text-red-400 text-sm px-4 py-3 rounded-xl flex items-center gap-2">
                       <i className="ri-error-warning-line" />
