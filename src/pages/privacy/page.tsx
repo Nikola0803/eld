@@ -54,6 +54,7 @@ export default function PrivacyPage() {
                 'Process payments and manage your account',
                 'Communicate with you about your account and our services',
                 'Monitor and analyze usage patterns to improve our services',
+                'Associate the pages you viewed and how you arrived at our site with the contact information you submit through a form, so our team has context before following up with you',
                 'Comply with legal obligations and FMCSA requirements',
                 'Prevent fraud and protect the security of our systems',
               ].map((item) => (

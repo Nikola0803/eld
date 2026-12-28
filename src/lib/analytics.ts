@@ -14,7 +14,7 @@ const CRM_API_URL = import.meta.env.VITE_CRM_API_URL || "https://truckdriverjobs
 const SESSION_KEY = "eld_analytics_session";
 const REFERRER_KEY = "eld_analytics_referrer_sent";
 
-function getSessionId(): string {
+export function getSessionId(): string {
   let id = sessionStorage.getItem(SESSION_KEY);
   if (!id) {
     id = crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
