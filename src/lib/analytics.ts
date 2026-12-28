@@ -13,6 +13,28 @@ const CRM_API_URL = import.meta.env.VITE_CRM_API_URL || "https://truckdriverjobs
 
 const SESSION_KEY = "eld_analytics_session";
 const REFERRER_KEY = "eld_analytics_referrer_sent";
+const OPT_OUT_KEY = "eld_analytics_optout";
+
+/**
+ * A permanent, per-browser opt-out. This site has no login of its own (see
+ * the file header), so there's no "admin session" to key off of the way
+ * truckdriverjobs.co does — this is the only lever here. Visit any page once
+ * with ?eld_optout=1 and that browser stops sending analytics events
+ * entirely, until ?eld_optout=0 is visited. Has to be set on each
+ * device/browser individually, and is deliberately not IP-based — this
+ * tracker never sees or stores visitor IPs.
+ */
+function isOptedOut(): boolean {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const flag = params.get("eld_optout");
+    if (flag === "1") localStorage.setItem(OPT_OUT_KEY, "1");
+    else if (flag === "0") localStorage.removeItem(OPT_OUT_KEY);
+    return localStorage.getItem(OPT_OUT_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
 
 export function getSessionId(): string {
   let id = sessionStorage.getItem(SESSION_KEY);
@@ -41,6 +63,8 @@ function getAttributedReferrer(): string | null {
 }
 
 export function track(eventType: string, metadata: Record<string, unknown> = {}) {
+  if (isOptedOut()) return;
+
   const payload = {
     event_type: eventType,
     session_id: getSessionId(),
