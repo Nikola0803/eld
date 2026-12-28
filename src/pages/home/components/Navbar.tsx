@@ -25,7 +25,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-8">
           <Link to="/#services" className="text-slate-300 hover:text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap">Services</Link>
           <Link to="/safety-check" className="text-slate-300 hover:text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap">Safety Check</Link>
           <Link to="/blog" className="text-slate-300 hover:text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap">Blog</Link>
@@ -34,7 +34,7 @@ export default function Navbar() {
         </div>
 
         {/* Right CTAs */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
           <a
             href="tel:+15412165007"
             className="flex items-center gap-2 border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap"
@@ -52,7 +52,7 @@ export default function Navbar() {
 
         {/* Mobile Hamburger */}
         <button
-          className="md:hidden text-white text-2xl cursor-pointer"
+          className="lg:hidden text-white text-2xl cursor-pointer"
           onClick={() => setMobileOpen(!mobileOpen)}
         >
           <i className={mobileOpen ? 'ri-close-line' : 'ri-menu-line'}></i>
@@ -61,11 +61,10 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-[#0F172A] border-t border-slate-800 px-6 py-4 flex flex-col gap-4">
+        <div className="lg:hidden bg-[#0F172A] border-t border-slate-800 px-6 py-4 flex flex-col gap-4">
           <Link to="/#services" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Services</Link>
           <Link to="/safety-check" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Safety Check</Link>
           <Link to="/blog" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Blog</Link>
-          <Link to="/pricing" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Pricing</Link>
           <Link to="/pricing" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Pricing</Link>
           <Link to="/contact" className="text-slate-300 hover:text-white text-sm font-medium cursor-pointer" onClick={() => setMobileOpen(false)}>Contact</Link>
           <a href="tel:+15412165007" className="bg-[#F97316] text-white px-4 py-2 rounded-full text-sm font-semibold text-center whitespace-nowrap cursor-pointer">
