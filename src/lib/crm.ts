@@ -8,6 +8,8 @@
  * POST /api/business/contact.
  */
 
+import { getSessionId } from "./analytics";
+
 const CRM_API_URL = import.meta.env.VITE_CRM_API_URL || "https://truckdriverjobs.co";
 
 export interface EnquiryPayload {
@@ -23,7 +25,11 @@ export function submitEnquiry(payload: EnquiryPayload) {
     fetch(`${CRM_API_URL}/api/business/contact`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...payload, type: "enquiry", channel: "website", site: "eld" }),
+      // session_id links this enquiry to the same session this site's own
+      // pageview tracking already uses, so the admin can show the visit
+      // history and first-touch campaign that led to it. A nullable column
+      // on the admin side — harmless to send even before that lands.
+      body: JSON.stringify({ ...payload, type: "enquiry", channel: "website", site: "eld", session_id: getSessionId() }),
       keepalive: true,
     }).catch(() => { /* best-effort — never blocks the real form submission */ });
   } catch {
