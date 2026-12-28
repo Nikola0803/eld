@@ -241,7 +241,32 @@ function CarrierReport({ record, onReset }: { record: CarrierRecord; onReset: ()
   );
 }
 
-export default function SafetyScoreChecker() {
+function ComingSoonState() {
+  return (
+    <div className="bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-2xl p-5 w-full">
+      <div className="flex items-center gap-2 mb-4">
+        <div className="w-8 h-8 flex items-center justify-center bg-[#F97316]/20 rounded-lg">
+          <i className="ri-shield-check-line text-[#F97316] text-base" />
+        </div>
+        <div>
+          <p className="text-white text-sm font-bold">Safety Score Checker</p>
+          <p className="text-slate-500 text-[10px]">Real FMCSA public safety record</p>
+        </div>
+      </div>
+      <p className="text-slate-400 text-xs leading-relaxed mb-4">
+        We're connecting this to FMCSA's real safety database. It's not live yet — check back soon, or talk to us directly in the meantime.
+      </p>
+      <Link
+        to="/contact"
+        className="block bg-[#F97316] hover:bg-orange-600 text-white text-center px-5 py-3 rounded-full text-sm font-bold transition-all hover:scale-105 cursor-pointer whitespace-nowrap"
+      >
+        Contact Us
+      </Link>
+    </div>
+  );
+}
+
+function SafetyScoreCheckerLive() {
   const [dotNumber, setDotNumber] = useState('');
   const [loading, setLoading] = useState(false);
   const [record, setRecord] = useState<CarrierRecord | null>(null);
@@ -340,4 +365,16 @@ export default function SafetyScoreChecker() {
     </div>
     </div>
   );
+}
+
+/**
+ * Hidden by default — set VITE_SAFETY_CHECKER_LIVE=true (and redeploy) once
+ * FMCSA_WEBKEY is set and confirmed working end-to-end. Until then, every
+ * visitor (including anyone following a cold-outreach email link straight
+ * to /safety-check) sees a plain "coming soon" card instead of either the
+ * old fabricated results or a raw "not configured yet" error.
+ */
+export default function SafetyScoreChecker() {
+  const live = import.meta.env.VITE_SAFETY_CHECKER_LIVE === 'true';
+  return live ? <SafetyScoreCheckerLive /> : <ComingSoonState />;
 }
