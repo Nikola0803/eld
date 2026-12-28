@@ -115,9 +115,6 @@ export default function ELDMandatePage() {
             <Link to="/contact" className="bg-[#F97316] hover:bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">
               Set Up ELD Monitoring
             </Link>
-            <Link to="/blog/eld-compliance-monitoring" className="border border-slate-600 hover:border-slate-400 text-slate-300 hover:text-white px-10 py-4 rounded-full font-bold text-base transition-all cursor-pointer whitespace-nowrap inline-block">
-              Read: Why ELD Monitoring Is Non-Negotiable
-            </Link>
           </div>
         </div>
       </section>
