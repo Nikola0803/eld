@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import Captcha, { type CaptchaHandle } from '@/components/Captcha';
+import { submitEnquiry } from '@/lib/crm';
 
 const ELD_PROVIDERS = ['Motive (KeepTruckin)', 'Samsara', 'GeoTab', 'Verizon Connect', 'Omnitracs', 'PeopleNet', 'Other'];
 const FLEET_SIZES = ['1 truck (Owner-Operator)', '2–5 trucks', '6–15 trucks', '16–50 trucks', '51–200 trucks', '200+ trucks'];
@@ -27,6 +28,13 @@ export default function ContactSection() {
       if (typeof value === 'string') params.append(key, value);
     });
     params.append('captcha_token', captchaToken);
+
+    submitEnquiry({
+      name: [data.get('first_name'), data.get('last_name')].filter(Boolean).join(' ').trim(),
+      email: (data.get('email') as string) || undefined,
+      phone: (data.get('phone') as string) || undefined,
+      message: msg || undefined,
+    });
 
     setStatus('sending');
     try {
